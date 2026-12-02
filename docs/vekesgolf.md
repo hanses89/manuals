@@ -102,7 +102,7 @@ til han er i gang att om våren.
 | | Kva det er |
 |---|---|
 | **Dagspott** | 25 kr per deltakar. Den som vinn kvelden, får heile potten den kvelden |
-| **Sesongpott** | 25 kr per deltakar. Veks gjennom heile vinteren, og går til den som har dei **fem beste rundane** samanlagt |
+| **Sesongpott** | 25 kr per deltakar. Veks gjennom heile vinteren. **Den beste halvparten av rundane tel**, så du kan stå over nokre kveldar og framleis vere med |
 
 Det er same mønsteret som CTP og ace pot. Skilnaden er at sesongpotten har ein
 **kjend sluttdato** — han blir betalt ut når ligaen er over, ikkje når nokon
@@ -110,9 +110,7 @@ treffer noko.
 
 !!! merk "Avlyst midtvegs? Potten går til den som leiar"
     Blir sesongen avbroten, blir ikkje pengane refunderte. Dei rundane som er
-    spelte talde, og den som leiar på dei fem beste får potten.
-
-    Er det spelt færre enn fem rundar, tel alle som er spelte.
+    spelte talde, og den som leiar får potten.
 
 ### Slik blir du med
 
