@@ -89,9 +89,50 @@ skjedd enno, og det er difor summen på framsida er så stor som han er.
 
 CTP-holet varierer frå runde til runde og står på framsida før kvar runde.
 
+## Om vinteren: KFG Putting League
+
+Når ukesgolfen er over for sesongen, held klubben fram i hallen. **Kvar
+tysdag kl. 20 i Norheimsund Idrettshall**, gjennom heile vinteren.
+
+Framsida byter då om: puttekvelden står øvst, og ukesgolfen flyttar seg ned
+til han er i gang att om våren.
+
+### To pottar, som om sommaren
+
+| | Kva det er |
+|---|---|
+| **Dagspott** | 25 kr per deltakar. Den som vinn kvelden, får heile potten den kvelden |
+| **Sesongpott** | 25 kr per deltakar. Veks gjennom heile vinteren, og går til den som står øvst samanlagt når ligaen er ferdig |
+
+Det er same mønsteret som CTP og ace pot. Skilnaden er at sesongpotten har ein
+**kjend sluttdato** — han blir betalt ut når ligaen er over, ikkje når nokon
+treffer noko.
+
+!!! merk "Avlyst midtvegs? Potten går til den som leiar"
+    Blir sesongen avbroten, blir ikkje pengane refunderte. Dei kveldane som er
+    spelte talde, og leiaren får potten.
+
+### Slik blir du med
+
+Trykk på knappen på framsida — **Dagspott**, **Sesongpott** eller **Begge** —
+på same måte som for ukesgolfen. Du skriv inga melding.
+
+Du kan betale heilt til kveldsvinnaren er registrert. Det er med vilje mildare
+enn ukesgolfen, som stenger når runden startar: i hallen møter folk opp og
+betaler på staden, og det skal gå an å bli med sjølv om du kom fem minutt for
+seint.
+
+!!! merk "Påmelding og stilling er i DGPUTT"
+    Appen held styr på **pengane**. Sjølve puttinga og stillinga ligg i
+    DGPUTT-appen — last han ned, registrer deg, og søk opp **KFGPL**.
+
+    Difor står det ingen resultatliste her. Ei liste som blir kopiert er ei
+    liste som blir gammal.
+
 ## Sidene
 
 - **Framsida** – neste runde, kva som ligg i ace potten, og korleis du blir med.
+  Om vinteren står puttekvelden øvst i staden.
 - **Pott** – ace potten, forrige CTP-vinnar og dei siste vinnarane.
 - **Historikk** – alle spelte runder, gruppert på sesong.
 - **Hjul** – lykkehjulet som trekkjer ein premievinnar blant spelarane. Det blir
