@@ -382,6 +382,22 @@ Med Google treng du ikkje passord. Har du alt ein konto med same e-post, blir
 Google kopla til han, og du kan logge inn på begge måtar. Profilen viser
 «Loggar inn med Google» under namnet ditt når det er gjort.
 
+### Passkey
+
+Med ein passkey loggar du inn med fingeravtrykk, andlet eller PIN-koden på
+telefonen eller PC-en, utan e-post og passord.
+
+1. Logg inn som vanleg, og gå til **Profil → Innstillingar**.
+2. Under **Passkeys** kan du endre namnet (t.d. «iPhone»), og trykk **Legg til
+   passkey**.
+3. Stadfest med fingeravtrykk, andlet eller PIN-kode.
+
+Neste gong trykkjer du **Logg inn med passkey** på innloggingssida. Passkeys som
+blir synkroniserte (t.d. med iCloud-nøkkelring eller Google Passordlagring), er
+merkte «synkronisert» og verkar på alle einingane dine. Du kan ha opptil ti, og
+fjerne dei under **Innstillingar**. DiscPulse lagrar berre ein offentleg nøkkel,
+aldri fingeravtrykket eller andletet ditt.
+
 Rundar du alt har spelt på telefonen utan å vere innlogga, blir knytte til
 kontoen av seg sjølv neste gong appen synkroniserer. Den første spelaren i
 runden blir rekna som deg.
