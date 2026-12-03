@@ -815,6 +815,10 @@ Under søkefeltet på **Baner**, **Konkurransar** og **Klubbar** finn du filter,
 land, tal på hol, «med kart», kommande, pågåande eller ferdige konkurransar og
 DiscPulse eller Metrix. Filtera kan kombinerast med søket.
 
+På **Baner** kan du òg filtrere på **lengd** (under 1 km, 1–2 km, over 2 km) og sortere
+etter **Mest spelt** (fullførte rundar på DiscPulse siste 12 månader) eller **Namn A–Å**.
+Ein layout må passe alle filtera: «13–20» hol og «1–2 km» viser banar med ein slik layout.
+
 På mobil ligg **Rangering**, **Rating**, **Klubbar**, **Bagtag** og **Søk** i menyen **☰** øvst til høgre.
 På PC er menyen øvst samla i grupper: **Baner**, **Konkurransar ▾** (alle konkurransar,
 rangering, rating, bagtag, arrangør og ny konkurranse), **Klubbar**, **Profil ▾** (profil, rundane dine,
