@@ -81,7 +81,9 @@ Du kan òg starte slik:
    Trykk **+ Legg til spiller** for fleire (opptil 30).
 5. Sjekk **Antall hull** og **Starthull**. Startar gruppa på hol 7, set du
    starthol 7, så går appen 7, 8 … og rundt til 6.
-6. Vel **Uformell** eller **Trening**, og trykk **Start runden**.
+6. Vel **Uformell** eller **Trening**, og trykk **Start runden**. Er det ei
+   oppvarmings- eller moroarunde, tek du av **Tel med i statistikken**. Då kjem runden
+   ikkje med i statistikken din, banerekordane eller holsnitta.
 
 !!! tip "Klar for område utan dekning"
     Når runden startar, blir banedata lagra på telefonen. Resten av runden
@@ -118,7 +120,7 @@ holet ditt mot snittet og det dyraste. Når runden er heil, viser oppsummeringa 
 Par kjem frå layouten og kan ikkje endrast under runden – er det feil, rettar ein baneredaktør det i baneeditoren. Under er det eit kort per spelar. Er de fleire, er korta tettare (mindre knappar og
 **+ OB** ved sida av tala 1–6), så heile kortet får plass på skjermen.
 
-Med fleire spelarar står korta i kasterekkjefølgja, med nummer framfor namnet. Vil du ha rekkjefølgja på heile skjermen før kvart nytt hol (store namn, total og scoren frå førre hol), slår du på **Kasterekkjefølgje før kvart hol** under **Profil → ⚙ Innstillingar**. Då trykkjer du **Start holet ›** for å føre score. Den som hadde lågast score på førre hol, kastar først. Står dei likt, gjeld rekkjefølgja frå holet før. Den første utan score på holet er merkt **Neste ut**.
+Med fleire spelarar står korta i kasterekkjefølgja, med nummer framfor namnet. Vil du ha rekkjefølgja på heile skjermen før kvart nytt hol (store namn, total og scoren frå førre hol), slår du på **Kasterekkjefølgje før kvart hol** under **Profil → ⚙ Innstillingar**. Då trykkjer du **Start holet ›** for å føre score. Den som hadde lågast score på førre hol, kastar først. Står dei likt, gjeld rekkjefølgja frå holet før. Den første utan score på holet er merkt **Neste ut**. Trykk **🔊 Les opp**, så les telefonen opp holet, par og rekkjefølgja (talesyntesen i nettlesaren; ingenting blir sendt nokon stad).
 
 | Gjer | Slik |
 |---|---|
@@ -136,6 +138,10 @@ Vel statistikk når du set opp runden (**Av**, **Rask** eller **Kast for kast**;
 (berre di) kjem det knappar for **Fairway**, **C1** og **C2** (nådde sirkelen i
 regulation, altså på par − 2 kast eller færre; C1 gjeld òg som C2) og talet på
 **putt**. Statistikken blir synka som scoren og fungerer offline.
+
+I same menyen (**📊**) kan du på uformelle rundar og treningsrundar òg:
+- slå **Tel med i statistikken** av eller på igjen
+- byte **Starthol** midt i runden, til dømes om gruppa måtte starte på eit anna hol. Rekkjefølgja på hola følgjer med.
 
 Under **Profil → Statistikken min** ser du fordelinga av birdie, par og bogey frå
 alle individuelle rundar, og fairway-, C1R- og C2R-prosent og putt per hol frå hola
