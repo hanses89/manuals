@@ -715,8 +715,10 @@ att. Ei bane som ein annan klubb driv, kan ikkje krevjast. Du kan òg opprette e
 For norske klubbar viser klubbsida òg organisasjonsnummer, organisasjonsform,
 kommune og nettside frå Einingsregisteret (Brønnøysund), når klubben er
 registrert der. Er diskgolfgruppa ein del av eit større idrettslag, står
-morsorganisasjonen oppført. Personopplysningar som styremedlemer, e-post og
-telefon blir ikkje henta.
+morsorganisasjonen oppført. For finske klubbar som er registrerte foreiningar
+(«ry»), kjem dei same opplysningane frå det finske føretaksregisteret YTJ, med
+Y-tunnus i staden for organisasjonsnummer. Personopplysningar som
+styremedlemer, adresser, e-post og telefon blir ikkje henta.
 
 ### Administrere ein importert klubb
 
