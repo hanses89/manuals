@@ -907,6 +907,8 @@ tilbake.
   bogey …), mørke stykke står att, og ei lysegrøn linje på innsida markerer holet du står på.
 - **Klokkeslettet** står nedst, med synk-prikken til venstre.
 - Har bana GPS-punkt: **→ 54 m** (grøn) = avstanden til korga frå der du står.
+  Klokka vibrerer éin gong når du kjem innanfor C2 (20 m) og to gonger innanfor C1 (10 m),
+  berre før du har ført scoren din på holet. Slår du av vibrasjon på klokka, er dette òg av.
 - Prikken ved klokkeslettet: **grøn** = alt er synka, **grå** = ventar på å sende.
 
 ### Start ein runde
