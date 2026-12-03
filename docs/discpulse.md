@@ -553,6 +553,8 @@ Kvar layout viser òg kor lang tid ein runde tek (*≈ 1 t 10 min per runde*, me
 rundar med ekte start og slutt, minst tre) og kor vanskeleg han er (*snitt +6 (433 kort)*,
 snittet mot par over fullførte kort, minst fem, importerte resultat medrekna). Tida finst
 berre for rundar ført i DiscPulse, for Metrix-resultat har ikkje start og slutt.
+I banelista viser kortet til bana den typiske rundetida over alle dei opne layoutane (*⏱ ≈ 1 t 10 min*),
+etter same regel.
 - **Kart**: berre kartet.
 - **Resultat**: konkurransane på bana, nyaste først, med lenkje til resultata.
 - **Rundane dine** (innlogga): statistikken din på bana og alle rundane dine der.
