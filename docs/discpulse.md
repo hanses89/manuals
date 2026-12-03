@@ -79,6 +79,9 @@ Du kan òg starte slik:
    kopla til kontoen sin: runden kjem på profilen deira (og tel i statistikken deira) når
    dei har godteke under **Profil → Rundar du er lagd til i**.
    Trykk **+ Legg til spiller** for fleire (opptil 30).
+   Rekkjefølgja i lista er kasterekkjefølgja frå første tee. Trykk **↑** for å flytte
+   ein spelar opp, eller **🔀 Stokk** for å trekkje rekkjefølgja. Du er framleis deg sjølv
+   på kortet, same kvar i rekkjefølgja du står. (På lagrundar avgjer lagnummeret rekkjefølgja.)
 5. Sjekk **Antall hull** og **Starthull**. Startar gruppa på hol 7, set du
    starthol 7, så går appen 7, 8 … og rundt til 6.
 6. Vel **Uformell** eller **Trening**, og trykk **Start runden**. Er det ei
