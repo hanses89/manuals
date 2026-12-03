@@ -909,6 +909,8 @@ tilbake.
 - Har bana GPS-punkt: **→ 54 m** (grøn) = avstanden til korga frå der du står.
   Klokka vibrerer éin gong når du kjem innanfor C2 (20 m) og to gonger innanfor C1 (10 m),
   berre før du har ført scoren din på holet. Slår du av vibrasjon på klokka, er dette òg av.
+- **MENU → Holkart** (når holet har GPS-punkt): holet snudd med teen nedst og korga øvst, med
+  hollinja, ein ring for C1 (10 m), kvar du står og avstanden til korga. SELECT eller BACK lukkar kartet.
 - Prikken ved klokkeslettet: **grøn** = alt er synka, **grå** = ventar på å sende.
 
 ### Start ein runde
