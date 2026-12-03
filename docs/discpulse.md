@@ -161,8 +161,9 @@ Vel **Kast for kast** (i oppsettet eller under **📊**), så knappen viser **�
 rad kjem panelet **Kast for kast**:
 
 1. Kast 1 er alltid frå teen, så du treng ikkje trykkje noko før du kastar.
-2. Gå til discen og trykk kvar kastet landa: **C1**, **C2**, **Fairway**, **Rough**,
+2. Gå til discen og trykk kvar kastet landa: **C1** (0–10 m), **C2** (10–20 m), **Fairway**, **Rough**,
    **OB**, **Mando-miss** eller **I kurva**. Neste kast startar då frå der du står.
+   Over vala står kvar kastet startar: **Frå teen**, **Frå C1** og så vidare, eller **Frå droppsona** etter OB eller mando-miss.
 3. Når du trykkjer **I kurva**, blir scoren sett til talet på kast, pluss eitt straffeslag
    per OB og per mando-miss.
 
@@ -178,7 +179,7 @@ Vala står med det mest sannsynlege først:
 
 Appen reknar ut kor langt kvart kast var, og viser kor langt det er att til kurva
 (når holet har koordinatar for kurva). Trykk på kasttypen (Drive, Innspel, Putt) for å
-endre han, og **↶ Angre** for å ta bort det siste. Under **Profil → Statistikken min**
+endre han, og **↶ Angre kast** nedst i panelet for å ta bort det siste. Under **Profil → Statistikken min**
 ser du putteprosent frå C1 og C2, scramble og snittlengda på drivane dine.
 
 ### Lagrunde (doubles)
