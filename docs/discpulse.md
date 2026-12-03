@@ -612,6 +612,16 @@ Hola får kart når nokon har plassert tee og korg:
 startar innan 60 dagar, på baner innan 15 mil, med den næraste først. Lista kjem av
 seg sjølv når appen får bruke posisjonen.
 
+### Arrangørsida
+
+**Konkurransar → Arrangør** samlar alt du arrangerer: konkurransar du har oppretta,
+konkurransane til klubbar der du er eigar eller administrator, og konkurransar på
+baner klubbane dine driv. Øvst står talet på komande konkurransar, påmelde, kor
+mange som står på venteliste og kor mange konkurransar du har arrangert det siste
+året. Tabellen over komande konkurransar viser påmelde mot maks, venteliste, kor
+mange som har sjekka inn, grupper og resultat. Trykk på ein konkurranse for å
+opne han.
+
 ### Meld deg på
 
 1. Opne konkurransen under **Konkurranser**, eller frå klubbsida.
@@ -782,7 +792,7 @@ DiscPulse eller Metrix. Filtera kan kombinerast med søket.
 
 På mobil ligg **Rangering**, **Rating**, **Klubbar**, **Bagtag** og **Søk** i menyen **☰** øvst til høgre.
 På PC er menyen øvst samla i grupper: **Baner**, **Konkurransar ▾** (alle konkurransar,
-rangering, rating, bagtag og ny konkurranse), **Klubbar**, **Profil ▾** (profil, rundane dine,
+rangering, rating, bagtag, arrangør og ny konkurranse), **Klubbar**, **Profil ▾** (profil, rundane dine,
 varsel og innstillingar) og **Spel**.
 
 ## Rangering
@@ -791,6 +801,14 @@ varsel og innstillingar) og **Spel**.
 per land (Noreg, Sverige, Danmark, Finland eller alle). Frå klubbsida kan du sjå
 rangeringa for medlemene i klubben. Ratinga er rekna ut av DiscPulse etter same
 metode som Metrix, men er **ikkje** den offisielle Metrix-ratinga.
+
+På PC er rangeringa ein tabell med endringa sidan førre utrekning, Quick Rating,
+tal på rundar og hol og datoen ratinga vart rekna ut. Med **Sorter** kan du sjå
+**Størst framgang** eller **Flest rundar** først. Plassen er alltid plassen etter
+rating.
+
+På PC viser spelarsida ratinga og utviklinga til venstre og dei rata rundane som
+ein tabell til høgre.
 
 ## Rating
 
