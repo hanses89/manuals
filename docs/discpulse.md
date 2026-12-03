@@ -369,6 +369,9 @@ Merket øvst til høgre viser om rundane er sende vidare:
 Når du er utan nett, står det **Du er frakoblet** øvst. Du kan halde fram
 som vanleg, òg om du lukkar appen eller lastar sida på nytt.
 
+På Android (Chrome, Edge, Samsung Internet) blir runden sendt så snart du får dekning,
+sjølv om appen er lukka. På iPhone og i Firefox blir han sendt neste gong du opnar appen.
+
 !!! warning "Ikkje slett nettlesardata før runden er synkronisert"
     Til merket viser ✓ Synkronisert, finst runden berre på telefonen din.
 
