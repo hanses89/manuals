@@ -919,6 +919,11 @@ tilbake.
   klokka innan 12 timar, hentar ho runden sjølv. Er appen alt open, finn klokka runden
   innan 10 sekund medan hovudmenyen er open, eller med ein gong når du vel
   **Runde fra mobil**. Klokka står på holet du er på.
+- **Konkurranse:** er du stadfesta på eit kort i ein konkurranse som er i gang (vanleg
+  slagspel), får klokka kortet ditt med alle på det, og det går føre ei vanleg runde. Har
+  ingen ført noko enno, vel du **Runde fra mobil** sjølv; klokka startar kortet berre når du ber
+  om det. Du kan føre for alle på kortet, som på mobilen. Når konkurransen er ferdig, slepper
+  klokka kortet. Dobbel-konkurransar fører du på mobilen.
 - **Frå klokka:** vel **Baner nær meg**, så bana og layouten. Finn ikkje klokka posisjonen
   innan 15 sekund, står det **Ingen GPS-posisjon** – gå ut i ope lende og trykk **SELECT**
   for å prøve igjen.
