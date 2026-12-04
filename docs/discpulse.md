@@ -1017,6 +1017,16 @@ Har Form Lab bomma på ein fase eller eit ledd, trykkjer du **✎ Rett manuelt**
 Fann ikkje Form Lab noko kast, kan du setje **reachback** og **slepp** sjølv, så får du målingane likevel. Hole punkt
 på skjelettet er ledd modellen er usikker på.
 
+### Lagre og sjå utviklinga
+
+Er du innlogga, kan du trykkje **Lagre analysen** under målingane, gjerne med eit notat (til dømes «driver, hyzer,
+motvind»). Berre skjelettpunkta og målingane blir lagra – **ikkje videoen** – og berre du ser dei.
+
+Under **Mine analysar** (lenkja øvst i Form Lab) står alle lagra kast med målingane side om side, så du ser om
+reachbacken blir djupare eller tempoet jamnare. Trykk på datoen for å opne eit kast: skjelettet blir spelt av utan
+video (¼, ½ eller full fart, eller bilete for bilete), og du kan slette analysen. Analysane er med når du lastar ned
+dataa dine under Personvern, og dei blir sletta saman med kontoen. Du kan ha 200 analysar.
+
 Finn ikkje Form Lab noko kast, eller er videoen dårleg (låg biletfrekvens, kroppen utanfor biletet, dårleg lys),
 seier han frå om det i staden for å gjette. Form Lab gir ingen karakter enno, og han stiller ingen diagnosar: har du
 vondt, snakk med helsepersonell.
