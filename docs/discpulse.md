@@ -1003,6 +1003,20 @@ Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** last
    tempo. Kvar måling viser **sikkerheit** i prosent. Målingar merkte **Estimert** byggjer på djupn som modellen
    gjettar frå biletet, så ta dei med ei klype salt.
 
+### Rett manuelt
+
+Har Form Lab bomma på ein fase eller eit ledd, trykkjer du **✎ Rett manuelt**:
+
+- **◀ ▶** går eitt bilete om gongen.
+- **Set her** ved ein fase flyttar fasen til biletet som blir vist.
+- **Dra eit ledd** på skjelettet for å flytte det. Du kan òg velje ledd i lista og flytte det med piltastane
+  (Shift for større steg).
+- Målingane blir rekna ut på nytt med ein gong. Det du har retta, blir merkt **✎ Retta**.
+- **Tilbake til automatisk** fjernar alle rettingane.
+
+Fann ikkje Form Lab noko kast, kan du setje **reachback** og **slepp** sjølv, så får du målingane likevel. Hole punkt
+på skjelettet er ledd modellen er usikker på.
+
 Finn ikkje Form Lab noko kast, eller er videoen dårleg (låg biletfrekvens, kroppen utanfor biletet, dårleg lys),
 seier han frå om det i staden for å gjette. Form Lab gir ingen karakter enno, og han stiller ingen diagnosar: har du
 vondt, snakk med helsepersonell.
