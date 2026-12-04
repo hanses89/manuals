@@ -987,6 +987,26 @@ nettet.
 | Prikken nedst er grå lenge | Klokka får ikkje sendt: sjekk at mobilen er i nærleiken med Garmin Connect og nett. Ingenting går tapt |
 | Klokka er kopla frå | Opne appen og kople til på nytt med koden (sjå over) |
 
+## Form Lab (beta)
+
+Form Lab analyserer backhanden din frå ein video. Du finn han under **Form Lab** i menyen, eller på `/form`.
+Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** lasta opp.
+
+1. **Film kastet** frå sida, vinkelrett på kasteretninga, med heile kroppen i biletet. Bruk sakte film (120 eller
+   240 bilete/s) om telefonen kan, godt lys og helst stativ. Ta med tilløpet og eit halvt sekund etter sleppet.
+2. Trykk **Vel video** og vel klippet. Vel **kastehand** (høgre eller venstre).
+3. Trykk **Analyser**. Første gong lastar sida ned modellen (ca. 20 MB), så går det raskare. Er videoen lengre enn
+   seks sekund, spolar du til like før kastet først.
+4. Når analysen er ferdig, ser du **skjelettet** over videoen (kastearmen i gult). Trykk på ein **fase**
+   (oppstilling, reachback, planting, power pocket, slepp, follow-through) for å hoppe dit i videoen.
+5. Under **Målingar** står reachback-djupn, albogevinkel, kneet på plantefoten, hofte–skulder-separasjon, balanse og
+   tempo. Kvar måling viser **sikkerheit** i prosent. Målingar merkte **Estimert** byggjer på djupn som modellen
+   gjettar frå biletet, så ta dei med ei klype salt.
+
+Finn ikkje Form Lab noko kast, eller er videoen dårleg (låg biletfrekvens, kroppen utanfor biletet, dårleg lys),
+seier han frå om det i staden for å gjette. Form Lab gir ingen karakter enno, og han stiller ingen diagnosar: har du
+vondt, snakk med helsepersonell.
+
 ## Språk og tema
 
 Under **Profil → Innstillinger** vel du språk (bokmål, nynorsk, engelsk,
