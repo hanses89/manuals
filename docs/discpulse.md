@@ -991,3 +991,14 @@ nettet.
 
 Under **Profil → Innstillinger** vel du språk (bokmål, nynorsk, engelsk,
 svensk, dansk eller finsk) og lyst, mørkt eller systemtema.
+
+## Tastatur og skjermlesar
+
+- **Hopp til innhaldet:** trykk **Tab** éin gong når ei side er open, så kjem lenkja *Hopp til innhaldet*. **Enter**
+  hoppar forbi menyen og rett til sida.
+- **Fokus** viser alltid kvar du er: ein tydeleg ramme rundt lenkja eller knappen.
+- **Dialogar** (til dømes *Avslutt runde*, kartet i fullskjerm og teeskiltet): fokus går inn i dialogen når han
+  opnar, **Tab** blir verande i han, **Esc** lukkar, og du kjem tilbake til knappen du kom frå.
+- **Skjermlesar:** scoreknappen les namnet og det som står på han, til dømes «Kari: 3 = Par». Fargane på
+  scorekortet har alltid eit merke ved sida av, så du treng ikkje sjå fargen.
+- Lyst og mørkt tema har tekst med god kontrast (WCAG 2.1 AA), og vi testar dette automatisk.
