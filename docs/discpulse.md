@@ -989,13 +989,13 @@ nettet.
 
 ## Form Lab (beta)
 
-Form Lab analyserer backhand og forehand frå ein video. Du finn han under **Form Lab** i menyen, eller på `/form`.
+Form Lab analyserer backhand, forehand og putting frå ein video. Du finn han under **Form Lab** i menyen, eller på `/form`.
 Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** lasta opp.
 
 1. **Film kastet** frå sida, vinkelrett på kasteretninga, med heile kroppen i biletet. Bruk sakte film (120 eller
    240 bilete/s) om telefonen kan, godt lys og helst stativ. Ta med tilløpet og eit halvt sekund etter sleppet.
-2. Trykk **Vel video** og vel klippet. Vel **kastehand** (høgre eller venstre) og **kasttype** (backhand eller
-   forehand).
+2. Trykk **Vel video** og vel klippet. Vel **kastehand** (høgre eller venstre) og **kasttype** (backhand, forehand eller
+   putt).
 3. Trykk **Analyser**. Første gong lastar sida ned modellen (ca. 20 MB), så går det raskare. Er videoen lengre enn
    seks sekund, spolar du til like før kastet først.
 4. Når analysen er ferdig, ser du **skjelettet** over videoen (kastearmen i gult). Trykk på ein **fase**
@@ -1011,6 +1011,19 @@ målingar: **albogebøy** og kor langt **albogen leier** framfor handleddet i po
 handleddet er over hoftene ved slepp) og **overkroppsrotasjon** frå reachback til slepp (estimert). Ut frå
 slepphøgda står det om kastet er ein **høg** eller **låg forehand** – begge er gode teknikkar, så det er ei
 skildring, ikkje ein karakter. Plantefoten er den motsette av kastehanda.
+
+### Putting
+
+Vel **Putt** og film **framanfrå**: kamera i brysthøgd, eit par meter framfor deg og litt til sides for kurva. Form Lab
+finn sjølv ut om du har filma framanfrå eller frå sida. Fasane er oppstilling, startposisjon, backswing, framføring,
+slepp og follow-through.
+
+Målingane er høgda i backswing og ved slepp, **beinbruk** (kor mykje hoftene blir løfta), **armbane** (kor langt handa
+avvik frå ei rett linje), **hovudrørsle**, **vektoverføring** og tempo. Framanfrå kjem òg **skuldrehalling** og kvar
+handa endar **sidevegs** frå kasteskuldra.
+
+Framanfrå føreslår Form Lab òg ein **puttestil** – spin, push eller spush. Det er eit forslag ut frå armbana,
+backswingen og beinbruken, og ingen stil er fasit. Samanliknar du to puttar med ulik stil, får du beskjed om det.
 
 ### Rett manuelt
 
