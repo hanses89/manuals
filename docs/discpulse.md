@@ -1053,7 +1053,9 @@ piltastane, for å sjå dato og verdi for kvart kast. Ei endring er ikkje ein ka
 målingane side om side, éin tabell per kasttype, så du ser om reachbacken blir djupare eller tempoet jamnare. Ved
 puttane står òg **Putting på bana**: kor mange puttar du sette i C1 og C2 på rundane dine (frå
 kast-for-kast-statistikken), ved sida av teknikken. Trykk på datoen for å opne eit kast: skjelettet blir spelt av utan
-video (¼, ½ eller full fart, eller bilete for bilete), og du kan slette analysen. Analysane er med når du lastar ned
+video (¼, ½ eller full fart, eller bilete for bilete), og du kan slette analysen. Under **Last ned** får du
+eit **bilete av ramma** du ser på (PNG, med vinklar om dei er på) – fint å sende til ein trenar – eller
+**skjelettpunkta** for kvart bilete som CSV til eit rekneark. Begge blir laga på telefonen, utan video. Analysane er med når du lastar ned
 dataa dine under Personvern, og dei blir sletta saman med kontoen. Du kan ha 200 analysar.
 
 ### Samanlikn to kast
