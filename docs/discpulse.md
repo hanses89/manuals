@@ -989,12 +989,13 @@ nettet.
 
 ## Form Lab (beta)
 
-Form Lab analyserer backhanden din frå ein video. Du finn han under **Form Lab** i menyen, eller på `/form`.
+Form Lab analyserer backhand og forehand frå ein video. Du finn han under **Form Lab** i menyen, eller på `/form`.
 Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** lasta opp.
 
 1. **Film kastet** frå sida, vinkelrett på kasteretninga, med heile kroppen i biletet. Bruk sakte film (120 eller
    240 bilete/s) om telefonen kan, godt lys og helst stativ. Ta med tilløpet og eit halvt sekund etter sleppet.
-2. Trykk **Vel video** og vel klippet. Vel **kastehand** (høgre eller venstre).
+2. Trykk **Vel video** og vel klippet. Vel **kastehand** (høgre eller venstre) og **kasttype** (backhand eller
+   forehand).
 3. Trykk **Analyser**. Første gong lastar sida ned modellen (ca. 20 MB), så går det raskare. Er videoen lengre enn
    seks sekund, spolar du til like før kastet først.
 4. Når analysen er ferdig, ser du **skjelettet** over videoen (kastearmen i gult). Trykk på ein **fase**
@@ -1002,6 +1003,14 @@ Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** last
 5. Under **Målingar** står reachback-djupn, albogevinkel, kneet på plantefoten, hofte–skulder-separasjon, balanse og
    tempo. Kvar måling viser **sikkerheit** i prosent. Målingar merkte **Estimert** byggjer på djupn som modellen
    gjettar frå biletet, så ta dei med ei klype salt.
+
+### Forehand
+
+Vel **Forehand** før du analyserer. Forehand har eigne fasar (**power position** i staden for power pocket) og eigne
+målingar: **albogebøy** og kor langt **albogen leier** framfor handleddet i power position, **slepphøgd** (kor høgt
+handleddet er over hoftene ved slepp) og **overkroppsrotasjon** frå reachback til slepp (estimert). Ut frå
+slepphøgda står det om kastet er ein **høg** eller **låg forehand** – begge er gode teknikkar, så det er ei
+skildring, ikkje ein karakter. Plantefoten er den motsette av kastehanda.
 
 ### Rett manuelt
 
@@ -1022,7 +1031,7 @@ på skjelettet er ledd modellen er usikker på.
 Er du innlogga, kan du trykkje **Lagre analysen** under målingane, gjerne med eit notat (til dømes «driver, hyzer,
 motvind»). Berre skjelettpunkta og målingane blir lagra – **ikkje videoen** – og berre du ser dei.
 
-Under **Mine analysar** (lenkja øvst i Form Lab) står alle lagra kast med målingane side om side, så du ser om
+Under **Mine analysar** (lenkja øvst i Form Lab) står alle lagra kast med målingane side om side, éin tabell per kasttype, så du ser om
 reachbacken blir djupare eller tempoet jamnare. Trykk på datoen for å opne eit kast: skjelettet blir spelt av utan
 video (¼, ½ eller full fart, eller bilete for bilete), og du kan slette analysen. Analysane er med når du lastar ned
 dataa dine under Personvern, og dei blir sletta saman med kontoen. Du kan ha 200 analysar.
