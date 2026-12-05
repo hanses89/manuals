@@ -1047,7 +1047,9 @@ på skjelettet er ledd modellen er usikker på.
 ### Lagre og sjå utviklinga
 
 Er du innlogga, kan du trykkje **Lagre analysen** under målingane, gjerne med eit notat (til dømes «driver, hyzer,
-motvind»). Berre skjelettpunkta og målingane blir lagra – **ikkje videoen** – og berre du ser dei.
+motvind»), og vel **Bane** om du vil hugse kvar du filma. Berre skjelettpunkta og målingane blir lagra – **ikkje
+videoen** – og berre du ser dei; banen blir ikkje vist for andre. Bana kan òg veljast, byttast eller fjernast seinare
+på det lagra kastet, og i **Mine analysar** kan du filtrere på bane for å sjå treninga per bane.
 
 Under **Mine analysar** (lenkja øvst i Form Lab, og frå **Utvikling** på profilen) viser **Utvikling** for kvar måling den
 siste verdien, endringa sidan førre kast og ei kurve over dei siste 20 kasta – peik på kurva, eller trykk på ho og bruk
