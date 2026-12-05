@@ -1057,7 +1057,10 @@ piltastane, for å sjå dato og verdi for kvart kast. Ei endring er ikkje ein ka
 målingane side om side, éin tabell per kasttype, så du ser om reachbacken blir djupare eller tempoet jamnare. Ved
 puttane står òg **Putting på bana**: kor mange puttar du sette i C1 og C2 på rundane dine (frå
 kast-for-kast-statistikken), ved sida av teknikken. Trykk på datoen for å opne eit kast: skjelettet blir spelt av utan
-video (¼, ½ eller full fart, eller bilete for bilete), og du kan slette analysen. Kryss av for **3D** for å sjå
+video (¼, ½ eller full fart, eller bilete for bilete), og du kan slette analysen. Kryss av for **Markering** og
+trykk to punkt i biletet for å teikne ei referanseline, til dømes loddrett gjennom plantefoten: lina står i alle bileta,
+så du ser om hovudet eller hofta flyttar seg forbi ho, og vinkelen mot vatnrett (↔) eller loddrett (↕) står ved lina.
+**Angre** tek bort den siste. Markeringane blir ikkje lagra, men kjem med på biletet du lastar ned. Kryss av for **3D** for å sjå
 skjelettet for same bilete frå ein annan kant: **Frå sida**, **Ovanfrå** eller som **Kameraet** såg det – dra i
 biletet, bruk **Drei** eller piltastane for å snu det. Djupna er modellen si gjetting frå eitt kamera, så sjå på det
 som ei skisse, ikkje ei måling. Under **Last ned** får du
@@ -1071,7 +1074,8 @@ I **Mine analysar** krysser du av to kast og trykkjer **Samanlikn dei valde**. K
 fase**: når kast A er i reachback, er kast B òg i reachback, sjølv om det eine kastet er raskare.
 
 - **Side om side** viser kvart kast slik det vart filma.
-- **Oppå kvarandre** legg skjeletta over kvarandre i same storleik (kast B i blått). Går kasta kvar sin veg i biletet,
+- **Oppå kvarandre** legg skjeletta over kvarandre i same storleik (kast B i blått). Med **Kast B synleg** gjer du B
+  meir gjennomsiktig, så kast A trer fram. Går kasta kvar sin veg i biletet,
   blir B spegla.
 - Spel av, gå bilete for bilete eller trykk på ein fase.
 - Tabellen viser målingane for A og B og **skilnaden** (B − A). Skilnaden seier korleis kasta er ulike, ikkje kva
