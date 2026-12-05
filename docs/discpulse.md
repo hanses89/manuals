@@ -1003,7 +1003,8 @@ Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** last
    (oppstilling, reachback, planting, power pocket, slepp, follow-through) for å hoppe dit i videoen.
 5. Under **Målingar** står reachback-djupn, albogevinkel, kneet på plantefoten, hofte–skulder-separasjon, balanse og
    tempo. Kvar måling viser **sikkerheit** i prosent. Målingar merkte **Estimert** byggjer på djupn som modellen
-   gjettar frå biletet, så ta dei med ei klype salt. Er delar av kroppen utanfor biletet i mange bilete, får du ei
+   gjettar frå biletet, så ta dei med ei klype salt. Kryss av for **Vinklar** for å sjå vinkelen i albogen på
+   kastearmen og i begge knea teikna på skjelettet for biletet som blir vist – òg på lagra kast. Er delar av kroppen utanfor biletet i mange bilete, får du ei
    åtvaring – gå lenger frå kameraet og film på nytt.
 
 ### Forehand
