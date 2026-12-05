@@ -994,15 +994,17 @@ Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** last
 
 1. **Film kastet** frå sida, vinkelrett på kasteretninga, med heile kroppen i biletet. Bruk sakte film (120 eller
    240 bilete/s) om telefonen kan, godt lys og helst stativ. Ta med tilløpet og eit halvt sekund etter sleppet.
-2. Trykk **Vel video** og vel klippet. Vel **kastehand** (høgre eller venstre) og **kasttype** (backhand, forehand eller
-   putt).
+   Skissa under tipsa viser kvar kameraet skal stå for kasttypen du har valt.
+2. Trykk **Vel video** og vel klippet. **Opptakssjekken** seier om oppløysinga og lyset er gode nok. Vel
+   **kastehand** (høgre eller venstre) og **kasttype** (backhand, forehand eller putt).
 3. Trykk **Analyser**. Første gong lastar sida ned modellen (ca. 20 MB), så går det raskare. Er videoen lengre enn
    seks sekund, spolar du til like før kastet først.
 4. Når analysen er ferdig, ser du **skjelettet** over videoen (kastearmen i gult). Trykk på ein **fase**
    (oppstilling, reachback, planting, power pocket, slepp, follow-through) for å hoppe dit i videoen.
 5. Under **Målingar** står reachback-djupn, albogevinkel, kneet på plantefoten, hofte–skulder-separasjon, balanse og
    tempo. Kvar måling viser **sikkerheit** i prosent. Målingar merkte **Estimert** byggjer på djupn som modellen
-   gjettar frå biletet, så ta dei med ei klype salt.
+   gjettar frå biletet, så ta dei med ei klype salt. Er delar av kroppen utanfor biletet i mange bilete, får du ei
+   åtvaring – gå lenger frå kameraet og film på nytt.
 
 ### Forehand
 
