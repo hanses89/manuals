@@ -1056,7 +1056,7 @@ dataa dine under Personvern, og dei blir sletta saman med kontoen. Du kan ha 200
 
 ### Samanlikn to kast
 
-I **Mine analysar** krysser du av to kast og trykkjer **Samanlikn dei to valde**. Kasta blir synkroniserte **fase for
+I **Mine analysar** krysser du av to kast og trykkjer **Samanlikn dei valde**. Kasta blir synkroniserte **fase for
 fase**: når kast A er i reachback, er kast B òg i reachback, sjølv om det eine kastet er raskare.
 
 - **Side om side** viser kvart kast slik det vart filma.
@@ -1065,6 +1065,13 @@ fase**: når kast A er i reachback, er kast B òg i reachback, sjølv om det ein
 - Spel av, gå bilete for bilete eller trykk på ein fase.
 - Tabellen viser målingane for A og B og **skilnaden** (B − A). Skilnaden seier korleis kasta er ulike, ikkje kva
   som er best.
+
+### Kor like er kasta?
+
+Kryss av **tre til seks** kast i **Mine analysar** og trykk **Samanlikn dei valde**. Då blir skjeletta **stabla**: alle
+kasta i same storleik oppå kvarandre i fasen du vel (til dømes slepp). Jo tettare skjeletta ligg, jo likare er kasta.
+Trykk på eit kast i lista for å utheve det. Tabellen under viser **snitt**, **spreiing** og **frå – til** for kvar
+måling. Lita spreiing tyder at kasta er like – ikkje at dei er gode.
 
 Finn ikkje Form Lab noko kast, eller er videoen dårleg (låg biletfrekvens, kroppen utanfor biletet, dårleg lys),
 seier han frå om det i staden for å gjette. Form Lab gir ingen karakter enno, og han stiller ingen diagnosar: har du
