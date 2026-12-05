@@ -1046,7 +1046,10 @@ på skjelettet er ledd modellen er usikker på.
 Er du innlogga, kan du trykkje **Lagre analysen** under målingane, gjerne med eit notat (til dømes «driver, hyzer,
 motvind»). Berre skjelettpunkta og målingane blir lagra – **ikkje videoen** – og berre du ser dei.
 
-Under **Mine analysar** (lenkja øvst i Form Lab) står alle lagra kast med målingane side om side, éin tabell per kasttype, så du ser om
+Under **Mine analysar** (lenkja øvst i Form Lab, og frå **Utvikling** på profilen) viser **Utvikling** for kvar måling den
+siste verdien, endringa sidan førre kast og ei kurve over dei siste 20 kasta – peik på kurva, eller trykk på ho og bruk
+piltastane, for å sjå dato og verdi for kvart kast. Ei endring er ikkje ein karakter. Under står alle lagra kast med
+målingane side om side, éin tabell per kasttype, så du ser om
 reachbacken blir djupare eller tempoet jamnare. Trykk på datoen for å opne eit kast: skjelettet blir spelt av utan
 video (¼, ½ eller full fart, eller bilete for bilete), og du kan slette analysen. Analysane er med når du lastar ned
 dataa dine under Personvern, og dei blir sletta saman med kontoen. Du kan ha 200 analysar.
