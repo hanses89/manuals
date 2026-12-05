@@ -1050,8 +1050,9 @@ motvind»). Berre skjelettpunkta og målingane blir lagra – **ikkje videoen** 
 Under **Mine analysar** (lenkja øvst i Form Lab, og frå **Utvikling** på profilen) viser **Utvikling** for kvar måling den
 siste verdien, endringa sidan førre kast og ei kurve over dei siste 20 kasta – peik på kurva, eller trykk på ho og bruk
 piltastane, for å sjå dato og verdi for kvart kast. Ei endring er ikkje ein karakter. Under står alle lagra kast med
-målingane side om side, éin tabell per kasttype, så du ser om
-reachbacken blir djupare eller tempoet jamnare. Trykk på datoen for å opne eit kast: skjelettet blir spelt av utan
+målingane side om side, éin tabell per kasttype, så du ser om reachbacken blir djupare eller tempoet jamnare. Ved
+puttane står òg **Putting på bana**: kor mange puttar du sette i C1 og C2 på rundane dine (frå
+kast-for-kast-statistikken), ved sida av teknikken. Trykk på datoen for å opne eit kast: skjelettet blir spelt av utan
 video (¼, ½ eller full fart, eller bilete for bilete), og du kan slette analysen. Analysane er med når du lastar ned
 dataa dine under Personvern, og dei blir sletta saman med kontoen. Du kan ha 200 analysar.
 
