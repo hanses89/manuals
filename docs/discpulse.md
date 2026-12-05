@@ -1000,7 +1000,9 @@ Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** last
 3. Trykk **Analyser**. Første gong lastar sida ned modellen (ca. 20 MB), så går det raskare. Er videoen lengre enn
    seks sekund, spolar du til like før kastet først.
 4. Når analysen er ferdig, ser du **skjelettet** over videoen (kastearmen i gult). Trykk på ein **fase**
-   (oppstilling, reachback, planting, power pocket, slepp, follow-through) for å hoppe dit i videoen.
+   (oppstilling, reachback, planting, power pocket, slepp, follow-through) for å hoppe dit i videoen. Ser kastet
+   ut som ein annan kasttype enn du valde, står det kvifor (til dømes kva fot som er framme ved sleppet), og
+   **Analyser som …** byter med eitt trykk. Appen byter aldri av seg sjølv, og når han er usikker, seier han ingenting.
 5. Under **Målingar** står reachback-djupn, albogevinkel, kneet på plantefoten, hofte–skulder-separasjon, balanse og
    tempo. Kvar måling viser **sikkerheit** i prosent. Målingar merkte **Estimert** byggjer på djupn som modellen
    gjettar frå biletet, så ta dei med ei klype salt. Kryss av for **Vinklar** for å sjå vinkelen i albogen på
