@@ -998,7 +998,10 @@ Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** last
 2. Trykk **Vel video** og vel klippet. **Opptakssjekken** seier om oppløysinga og lyset er gode nok. Vel
    **kastehand** (høgre eller venstre) og **kasttype** (backhand, forehand eller putt).
 3. Trykk **Analyser**. Første gong lastar sida ned modellen (ca. 20 MB), så går det raskare. Er videoen lengre enn
-   seks sekund, spolar du til like før kastet først.
+   seks sekund, spolar du til like før kastet først. Har du filma **fleire kast** i same video (til dømes ei
+   puttøkt), trykk **Finn alle kast i videoen**. Appen går raskt gjennom opptil to minutt og listar kvart kast
+   med tidspunktet. Trykk på eit kast for å analysere det, lagre det, og ta det neste. Lagra kast får ein ✓.
+   Vel kastehand og kasttype før du leitar, sidan søket ser på kastearmen.
 4. Når analysen er ferdig, ser du **skjelettet** over videoen (kastearmen i gult). Trykk på ein **fase**
    (oppstilling, reachback, planting, power pocket, slepp, follow-through) for å hoppe dit i videoen. Ser kastet
    ut som ein annan kasttype enn du valde, står det kvifor (til dømes kva fot som er framme ved sleppet), og
