@@ -1122,8 +1122,8 @@ du kjenner frå proffvideoar. Videoen blir verande på telefonen, og videoen med
    nokre bilete: lina går mjukt gjennom punkta. **Angre siste** tek bort det siste trykket og det som vart følgt frå det.
    Filma du med telefonen i handa, eller følgde kameraet disken? Kryss av for **Kameraet rører seg**. Appen spelar då
    av videoen sakte éin gong og måler korleis kameraet flytta seg, slik at lina står fast i landskapet der disken flaug.
-   Det treng noko å halde seg til i biletet (tre, bakke, hus); berre blå himmel kan ikkje målast, og då seier appen frå.
-   Zoom undervegs blir ikkje retta opp.
+   Zoomar du eller held telefonen skeivt undervegs, blir det òg retta opp. Det treng noko å halde seg til i biletet
+   (tre, bakke, hus); berre blå himmel kan ikkje målast, og då seier appen frå.
 4. Vel **farge** og **tjukkleik**, og om lina skal **teiknast medan disken flyg** eller visast heil. Slå av **Merk
    disken** og spel av for å sjå resultatet.
 5. **Last ned video med lina** spelar videoen av éin gong og lagar ein ny video med lina. Ha sida open til han er
