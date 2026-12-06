@@ -1107,6 +1107,23 @@ vondt, snakk med helsepersonell.
 Under **Profil → Innstillinger** vel du språk (bokmål, nynorsk, engelsk,
 svensk, dansk eller finsk) og lyst, mørkt eller systemtema.
 
+## Sporlinje (beta)
+
+Under **Sporlinje** i menyen teiknar du flukta til disken som ei lysande linje over din eigen video av eit kast, slik
+du kjenner frå proffvideoar. Videoen blir verande på telefonen, og videoen med lina blir òg laga der.
+
+1. **Film kastet** med stativ, eller hald telefonen heilt i ro, bak eller ved sida av kastaren. Følgjer kameraet
+   disken, kjem lina på feil stad. Kast mot himmelen og høg biletfrekvens gjer disken lettast å følgje.
+2. Trykk **Vel video**. Gå til biletet der disken blir sleppt (med ◀ ▶ eller ved å spele av og stoppe), og trykk på
+   disken.
+3. Trykk **Følg disken**. Appen spelar av videoen sakte og følgjer disken så langt han klarer. Mistar han disken, går du
+   fram til der disken er att, trykkjer på han og trykkjer **Følg disken** igjen. Du kan òg trykkje inn disken sjølv i
+   nokre bilete: lina går mjukt gjennom punkta. **Angre siste** tek bort det siste trykket og det som vart følgt frå det.
+4. Vel **farge** og **tjukkleik**, og om lina skal **teiknast medan disken flyg** eller visast heil. Slå av **Merk
+   disken** og spel av for å sjå resultatet.
+5. **Last ned video med lina** spelar videoen av éin gong og lagar ein ny video med lina. Ha sida open til han er
+   ferdig. **Last ned bilete** gjev biletet som blir vist, med heile lina.
+
 ## Tastatur og skjermlesar
 
 - **Hopp til innhaldet:** trykk **Tab** éin gong når ei side er open, så kjem lenkja *Hopp til innhaldet*. **Enter**
