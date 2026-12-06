@@ -1112,13 +1112,17 @@ svensk, dansk eller finsk) og lyst, mørkt eller systemtema.
 Under **Sporlinje** i menyen teiknar du flukta til disken som ei lysande linje over din eigen video av eit kast, slik
 du kjenner frå proffvideoar. Videoen blir verande på telefonen, og videoen med lina blir òg laga der.
 
-1. **Film kastet** med stativ, eller hald telefonen heilt i ro, bak eller ved sida av kastaren. Følgjer kameraet
-   disken, kjem lina på feil stad. Kast mot himmelen og høg biletfrekvens gjer disken lettast å følgje.
+1. **Film kastet** med stativ eller med telefonen i ro, bak eller ved sida av kastaren. Kast mot himmelen og høg
+   biletfrekvens gjer disken lettast å følgje.
 2. Trykk **Vel video**. Gå til biletet der disken blir sleppt (med ◀ ▶ eller ved å spele av og stoppe), og trykk på
    disken.
 3. Trykk **Følg disken**. Appen spelar av videoen sakte og følgjer disken så langt han klarer. Mistar han disken, går du
    fram til der disken er att, trykkjer på han og trykkjer **Følg disken** igjen. Du kan òg trykkje inn disken sjølv i
    nokre bilete: lina går mjukt gjennom punkta. **Angre siste** tek bort det siste trykket og det som vart følgt frå det.
+   Filma du med telefonen i handa, eller følgde kameraet disken? Kryss av for **Kameraet rører seg**. Appen spelar då
+   av videoen sakte éin gong og måler korleis kameraet flytta seg, slik at lina står fast i landskapet der disken flaug.
+   Det treng noko å halde seg til i biletet (tre, bakke, hus); berre blå himmel kan ikkje målast, og då seier appen frå.
+   Zoom undervegs blir ikkje retta opp.
 4. Vel **farge** og **tjukkleik**, og om lina skal **teiknast medan disken flyg** eller visast heil. Slå av **Merk
    disken** og spel av for å sjå resultatet.
 5. **Last ned video med lina** spelar videoen av éin gong og lagar ein ny video med lina. Ha sida open til han er
