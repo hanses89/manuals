@@ -1081,6 +1081,11 @@ fase**: når kast A er i reachback, er kast B òg i reachback, sjølv om det ein
   meir gjennomsiktig, så kast A trer fram. Går kasta kvar sin veg i biletet,
   blir B spegla.
 - Spel av, gå bilete for bilete eller trykk på ein fase.
+- **Del med trenar** (i *Mine analysar*): trykk **Lag invitasjonslenkje** og send lenkja til treneren din. Ho kan
+  brukast éin gong og gjeld i sju dagar. Når treneren har opna ho innlogga og godteke, ser treneren alle analysane
+  dine i **Trenaroversikt** og kan skrive kommentarar, som du ser under kastet. Treneren kan aldri endre eller slette
+  noko. Under **Del med trenar** ser du kven som har tilgang, og **Fjern tilgang** stengjer med ein gong.
+  Kommentarane står att hos deg. Er du sjølv trenar, finn du spelarane dine under **Trenaroversikt**.
 - Er det lagt inn **referansekast** for kasttypen, står dei under eit lagra kast. Trykk på eitt for å samanlikne
   kastet ditt med referansen på same måte. Referansane viser berre skjelettet, aldri video, og kjelda står under.
 - Tabellen viser målingane for A og B og **skilnaden** (B − A). Skilnaden seier korleis kasta er ulike, ikkje kva
