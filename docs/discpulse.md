@@ -1114,9 +1114,10 @@ du kjenner frå proffvideoar. Videoen blir verande på telefonen, og videoen med
 
 1. **Film kastet** med stativ eller med telefonen i ro, bak eller ved sida av kastaren. Kast mot himmelen og høg
    biletfrekvens gjer disken lettast å følgje.
-2. Trykk **Vel video**. Gå til biletet der disken blir sleppt (med ◀ ▶ eller ved å spele av og stoppe), og trykk på
-   disken.
-3. Trykk **Følg disken**. Appen spelar av videoen sakte og følgjer disken så langt han klarer. Mistar han disken, går du
+2. Trykk **Vel video**. Gå til biletet like etter at disken blir sleppt (med ◀ ▶ eller ved å spele av og stoppe), og
+   trykk **Finn disken**. Appen ser etter noko lite som flyg jamt og rett, merkjer det og følgjer det med ein gong.
+   Finn han ikkje disken (han er for liten, eller noko anna rører seg likt), trykkjer du på disken sjølv.
+3. Har du trykt på disken sjølv, trykk **Følg disken**. Appen spelar av videoen sakte og følgjer disken så langt han klarer. Mistar han disken, går du
    fram til der disken er att, trykkjer på han og trykkjer **Følg disken** igjen. Du kan òg trykkje inn disken sjølv i
    nokre bilete: lina går mjukt gjennom punkta. **Angre siste** tek bort det siste trykket og det som vart følgt frå det.
    Filma du med telefonen i handa, eller følgde kameraet disken? Kryss av for **Kameraet rører seg**. Appen spelar då
