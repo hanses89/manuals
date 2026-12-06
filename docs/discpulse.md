@@ -753,6 +753,15 @@ layoutar), og kan gi andre rolla som baneredaktør, og ser
 konkurransane der under **Du arrangerer** på heimeskjermen. **Slepp** tek bana bort frå klubben
 att. Ei bane som ein annan klubb driv, kan ikkje krevjast. Du kan òg opprette ein ny klubb.
 
+**Treningsutfordringar.** Eigarar og administratorar i klubben trykkjer **Ny utfordring** på
+klubbsida, gir ho eit namn, vel kva som skal teljast og kor mykje (til dømes 20 rundar), og vel
+perioden. Dette kan teljast: rundar spela ferdige, hol spela, birdie eller betre, puttar sette
+innanfor C1 (frå kast-for-kast-statistikken) eller Form Lab-analysar som er lagra. For rundar,
+hol, birdiar og puttar kan dei velje at berre rundar på banane til klubben tel. Medlemer trykkjer
+**Bli med**. Då ser du kor langt du har kome og lista over dei andre som er med. Berre dei som har
+blitt med, blir viste, og rundar du har halde utanfor statistikken, tel ikkje. **Meld meg av**
+tek deg ut av lista, og går du ut av klubben, blir du teken ut av utfordringane hans òg.
+
 For norske klubbar viser klubbsida òg organisasjonsnummer, organisasjonsform,
 kommune og nettside frå Einingsregisteret (Brønnøysund), når klubben er
 registrert der. Er diskgolfgruppa ein del av eit større idrettslag, står
