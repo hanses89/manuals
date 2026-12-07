@@ -1017,6 +1017,10 @@ Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** last
    (oppstilling, reachback, planting, power pocket, slepp, follow-through) for å hoppe dit i videoen. Ser kastet
    ut som ein annan kasttype enn du valde, står det kvifor (til dømes kva fot som er framme ved sleppet), og
    **Analyser som …** byter med eitt trykk. Appen byter aldri av seg sjølv, og når han er usikker, seier han ingenting.
+   **Sakte film:** vel fart frå **1/16×** til **2×**. Kryss av for **Loop** og vel to fasar (til dømes reachback
+   til slepp), så blir berre den biten spelt av om og om igjen. Stripa med småbilete viser biletet for kvar fase – trykk
+   på eit for å hoppe dit. Med tastatur: mellomrom eller **K** spelar og stoppar, **J** saktare, **L** fortare,
+   komma og punktum går eitt bilete tilbake eller fram.
 5. Under **Målingar** står reachback-djupn, albogevinkel, kneet på plantefoten, hofte–skulder-separasjon, balanse og
    tempo. Kvar måling viser **sikkerheit** i prosent. Målingar merkte **Estimert** byggjer på djupn som modellen
    gjettar frå biletet, så ta dei med ei klype salt. Kryss av for **Vinklar** for å sjå vinkelen i albogen på
@@ -1071,7 +1075,7 @@ piltastane, for å sjå dato og verdi for kvart kast. Ei endring er ikkje ein ka
 målingane side om side, éin tabell per kasttype, så du ser om reachbacken blir djupare eller tempoet jamnare. Ved
 puttane står òg **Putting på bana**: kor mange puttar du sette i C1 og C2 på rundane dine (frå
 kast-for-kast-statistikken), ved sida av teknikken. Trykk på datoen for å opne eit kast: skjelettet blir spelt av utan
-video (¼, ½ eller full fart, eller bilete for bilete), og du kan slette analysen. Kryss av for **Markering** og
+video, med same sakte film som over, og du kan slette analysen. Kryss av for **Markering** og
 trykk to punkt i biletet for å teikne ei referanseline, til dømes loddrett gjennom plantefoten: lina står i alle bileta,
 så du ser om hovudet eller hofta flyttar seg forbi ho, og vinkelen mot vatnrett (↔) eller loddrett (↕) står ved lina.
 **Angre** tek bort den siste. Markeringane blir ikkje lagra, men kjem med på biletet du lastar ned. Kryss av for **3D** for å sjå
