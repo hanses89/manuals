@@ -1004,7 +1004,11 @@ Form Lab analyserer backhand, forehand og putting frå ein video. Du finn han un
 Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** lasta opp.
 
 1. **Film kastet** frå sida, vinkelrett på kasteretninga, med heile kroppen i biletet. Bruk sakte film (120 eller
-   240 bilete/s) om telefonen kan, godt lys og helst stativ. Ta med tilløpet og eit halvt sekund etter sleppet.
+   240 bilete/s) i kameraappen om telefonen kan, godt lys og helst stativ. Ta med tilløpet og eit halvt sekund
+   etter sleppet. Nettlesaren tek sjølv opp høgst om lag 60 bilete/s, så slo-mo frå kameraappen gir fleire bilete
+   rundt sleppet. Slike klipp blir ofte lagra senka: vel då under **Klippet er senka** kor mykje (240 bilete/s
+   spelt av i 30 er **×8**, 120 i 30 er **×4**). Analysen les då klippet i verkeleg tid, så millisekund og fart
+   stemmer, og tek opptil 3 sekund om gongen. Byter du verdien, må du analysere på nytt.
    Skissa under tipsa viser kvar kameraet skal stå for kasttypen du har valt.
 2. Trykk **Vel video** og vel klippet. **Opptakssjekken** seier om oppløysinga og lyset er gode nok. Vel
    **kastehand** (høgre eller venstre) og **kasttype** (backhand, forehand eller putt).
