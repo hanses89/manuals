@@ -1099,6 +1099,11 @@ fase**: når kast A er i reachback, er kast B òg i reachback, sjølv om det ein
   Kommentarane står att hos deg. Er du sjølv trenar, finn du spelarane dine under **Trenaroversikt**.
 - Er det lagt inn **referansekast** for kasttypen, står dei under eit lagra kast. Trykk på eitt for å samanlikne
   kastet ditt med referansen på same måte. Referansane viser berre skjelettet, aldri video, og kjelda står under.
+- **Referansespenn:** har trenarar sett eit spenn for ei måling, får målinga eit band med ein strek for kastet ditt,
+  og det står om kastet ligg **lågare enn**, **innanfor** eller **høgare enn** spennet, og kva spennet byggjer på.
+  Spenna er sette ut frå det trenarane har sett hjå sterke spelarar. Dei er ingen fasit, og stilar varierer. Alle
+  spenna står under **Form Lab → Referansespenn** (`/form/spenn`). Berre trenarar som ein administrator har lagt
+  til, kan endre dei. Er du ein slik trenar, finn du lenkja i **Trenaroversikt**.
 - Tabellen viser målingane for A og B og **skilnaden** (B − A). Skilnaden seier korleis kasta er ulike, ikkje kva
   som er best.
 
@@ -1125,18 +1130,19 @@ du kjenner frå proffvideoar. Videoen blir verande på telefonen, og videoen med
 
 1. **Film kastet** med stativ eller med telefonen i ro, bak eller ved sida av kastaren. Kast mot himmelen og høg
    biletfrekvens gjer disken lettast å følgje.
-2. Trykk **Vel video**. Gå til biletet like etter at disken blir sleppt (med ◀ ▶ eller ved å spele av og stoppe), og
-   trykk **Finn disken**. Appen ser etter noko lite som flyg jamt og rett, merkjer det og følgjer det med ein gong.
-   Finn han ikkje disken (han er for liten, eller noko anna rører seg likt), trykkjer du på disken sjølv.
-3. Har du trykt på disken sjølv, trykk **Følg disken**. Appen spelar av videoen sakte og følgjer disken så langt han klarer. Mistar han disken, går du
-   fram til der disken er att, trykkjer på han og trykkjer **Følg disken** igjen. Du kan òg trykkje inn disken sjølv i
-   nokre bilete: lina går mjukt gjennom punkta. **Angre siste** tek bort det siste trykket og det som vart følgt frå det.
-   Filma du med telefonen i handa, eller følgde kameraet disken? Kryss av for **Kameraet rører seg**. Appen spelar då
-   av videoen sakte éin gong og måler korleis kameraet flytta seg, slik at lina står fast i landskapet der disken flaug.
-   Zoomar du eller held telefonen skeivt undervegs, blir det òg retta opp. Det treng noko å halde seg til i biletet
-   (tre, bakke, hus); berre blå himmel kan ikkje målast, og då seier appen frå.
-4. Vel **farge** og **tjukkleik**, og om lina skal **teiknast medan disken flyg** eller visast heil. Slå av **Merk
-   disken** og spel av for å sjå resultatet.
+2. Trykk **Vel video**. Det er alt: appen går gjennom videoen (opptil 20 sekund), finn disken sjølv og teiknar lina
+   frå slippet til disken landar eller forsvinn, og spelar så av resultatet. Flyttar kameraet seg, blir det målt og
+   teke med av seg sjølv, så lina står fast i landskapet. Er disken borte bak eit tre ei lita stund, held lina fram
+   etterpå. Er kastet seinare i ein lang video, går du dit og trykkjer **Lag linja automatisk** på nytt.
+3. Bomma appen, opnar du **Rett opp sjølv**. Der kan du gå til biletet like etter slippet og trykkje **Finn disken**,
+   eller slå på **Merk disken**, trykkje på disken og trykkje **Følg disken**. Appen spelar då av videoen sakte og
+   følgjer disken så langt han klarer. Mistar han disken, går du fram til der disken er att og gjer det same igjen.
+   Du kan òg trykkje inn disken sjølv i nokre bilete: lina går mjukt gjennom punkta. **Angre siste** tek bort det
+   siste trykket og det som vart følgt frå det. **Kameraet rører seg** er kryssa av når appen målte at kameraet
+   flytta seg; du kan slå det av og på sjølv. Målinga treng noko å halde seg til i biletet (tre, bakke, hus); berre
+   blå himmel kan ikkje målast.
+4. Vel **farge** og **tjukkleik**, og om lina skal **teiknast medan disken flyg** eller visast heil, og spel av for å
+   sjå resultatet.
 5. **Last ned video med lina** spelar videoen av éin gong og lagar ein ny video med lina. Ha sida open til han er
    ferdig. **Last ned bilete** gjev biletet som blir vist, med heile lina.
 
