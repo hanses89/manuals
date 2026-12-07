@@ -349,7 +349,8 @@ endrar seg etter nattkøyringa. Driv klubben din ei bane, får du varsel når ei
 melder frå om eit problem der, og har du meldt frå sjølv, får du varsel når det er fiksa. Du får
 òg varsel når Metrix-profilen din blir kopla, når du får administrere ein klubb, eller når klubben
 din får ei bane (eller om førespurnaden blir avvist). Administratorar får varsel når ein
-førespurnad ventar på avgjerd, med lenkje rett til rett side under Admin.
+førespurnad ventar på avgjerd, med lenkje rett til rett side under Admin. Er du medlem i ein
+klubb, får du varsel når styret legg ut ei kunngjering eller ei ny treningsutfordring.
 Trykk på bjølla for lista. Då blir varsla merkte som lesne.
 Varsla er med i dataeksporten, og blir sletta saman med kontoen.
 
@@ -761,6 +762,7 @@ hol, birdiar og puttar kan dei velje at berre rundar på banane til klubben tel.
 **Bli med**. Då ser du kor langt du har kome og lista over dei andre som er med. Berre dei som har
 blitt med, blir viste, og rundar du har halde utanfor statistikken, tel ikkje. **Meld meg av**
 tek deg ut av lista, og går du ut av klubben, blir du teken ut av utfordringane hans òg.
+Når ei ny utfordring blir oppretta, får medlemene varsel i 🔔.
 
 For norske klubbar viser klubbsida òg organisasjonsnummer, organisasjonsform,
 kommune og nettside frå Einingsregisteret (Brønnøysund), når klubben er
