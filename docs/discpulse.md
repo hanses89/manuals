@@ -1128,12 +1128,16 @@ svensk, dansk eller finsk) og lyst, mørkt eller systemtema.
 Under **Sporlinje** i menyen teiknar du flukta til disken som ei lysande linje over din eigen video av eit kast, slik
 du kjenner frå proffvideoar. Videoen blir verande på telefonen, og videoen med lina blir òg laga der.
 
-1. **Film kastet** med stativ eller med telefonen i ro, bak eller ved sida av kastaren. Kast mot himmelen og høg
-   biletfrekvens gjer disken lettast å følgje.
+1. **Film kastet** med stativ eller med telefonen i ro, bak eller ved sida av kastaren. Bak kastaren, med heile
+   kroppen i biletet, er det appen kjenner best. Kast mot himmelen eller mørke tre og høg biletfrekvens gjer disken
+   lettast å følgje.
 2. Trykk **Vel video**. Det er alt: appen går gjennom videoen (opptil 20 sekund), finn disken sjølv og teiknar lina
    frå slippet til disken landar eller forsvinn, og spelar så av resultatet. Flyttar kameraet seg, blir det målt og
    teke med av seg sjølv, så lina står fast i landskapet. Er disken borte bak eit tre ei lita stund, held lina fram
-   etterpå. Er kastet seinare i ein lang video, går du dit og trykkjer **Lag linja automatisk** på nytt.
+   etterpå. Appen finn kastaren og slippet sjølv, og berre det som flyg ut frå handa kan vere disken, så eit gjerde
+   eller tre i bakgrunnen blir ikkje teke for han. Finn han slippet men ikkje disken, er starten merka: spol til der
+   disken landar og trykk der, og trykk gjerne på det høgaste punktet òg, så blir lina ein boge.
+   Er kastet seinare i ein lang video, går du dit og trykkjer **Lag linja automatisk** på nytt.
 3. Bomma appen, opnar du **Rett opp sjølv**. Der kan du gå til biletet like etter slippet og trykkje **Finn disken**,
    eller slå på **Merk disken**, trykkje på disken og trykkje **Følg disken**. Appen spelar då av videoen sakte og
    følgjer disken så langt han klarer. Mistar han disken, går du fram til der disken er att og gjer det same igjen.
