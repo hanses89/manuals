@@ -1045,6 +1045,13 @@ Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** last
    gjettar frå biletet, så ta dei med ei klype salt. Kryss av for **Vinklar** for å sjå vinkelen i albogen på
    kastearmen og i begge knea teikna på skjelettet for biletet som blir vist – òg på lagra kast. Er delar av kroppen utanfor biletet i mange bilete, får du ei
    åtvaring – gå lenger frå kameraet og film på nytt.
+6. **Vinkel over tid** viser albogen på kastearmen og kneet på plantefoten gjennom heile kastet, med fasane merkte.
+   Har trenarane sett eit spenn for albogevinkelen eller kneet, står det som eit felt ved fasen målinga høyrer til,
+   og under står det om kastet ditt er innanfor, lågare eller høgare. Trykk i diagrammet for å gå til det biletet.
+   **Kinematisk sekvens** viser når hofta, skuldra, albogen og handleddet på kastesida når toppfarten framover i
+   biletet, rekna frå slippet. Trenarar skildrar vanlegvis rekkjefølgja frå hofta og ut, men stilar varierer – det
+   er ei skildring, ikkje ein poengsum. Trykk på eit ledd for å sjå biletet. Med vanleg video (30–60 bilete i
+   sekundet) er tidene grove; film i sakte film for betre tal. Gjeld backhand og forehand.
 
 ### Forehand
 
