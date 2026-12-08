@@ -1032,6 +1032,12 @@ Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** last
    handledd), så står vinkelen ved toppunktet. Markeringane står i alle bileta, og videoknappane er borte medan du
    teiknar. Kryss av for **Banespor** for å sjå kvar handleddet på kastehanda, hovudet og midten av hofta har vore
    fram til biletet som blir vist: ei rund eller rett handleddsbane, eit hovud som står eller glir.
+
+   **Video i sakte film:** trykk **Last ned video** for å lage ein video av dei analyserte bileta – eller berre
+   loopen, om han er på – i farten du har valt (høgst 1×), med skjelett, banespor og markeringar slik du ser dei.
+   Videoen blir laga på telefonen og ikkje lasta opp. **Slør andletet** er på frå start: andletet blir gjort om til
+   store ruter ut frå kvar modellen ser nase, auge og øyre. Finn appen ikkje andletet i nokre bilete, seier han kor
+   mange, så sjå gjennom videoen før du deler han.
 5. Under **Målingar** står reachback-djupn, albogevinkel, kneet på plantefoten, hofte–skulder-separasjon, balanse og
    tempo. Kvar måling viser **sikkerheit** i prosent. Målingar merkte **Estimert** byggjer på djupn som modellen
    gjettar frå biletet, så ta dei med ei klype salt. Kryss av for **Vinklar** for å sjå vinkelen i albogen på
