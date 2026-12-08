@@ -1155,9 +1155,10 @@ du kjenner frå proffvideoar. Videoen blir verande på telefonen, og videoen med
    lettast å følgje.
 2. Trykk **Vel video**. Det er alt: appen finn først kastaren og slippet (videoen spelar då fort gjennom), les så
    bilete for bilete frå like før slippet, finn disken sjølv og teiknar lina frå slippet til disken landar eller
-   forsvinn, og spelar så av resultatet. Det tek om lag 20–25 sekund for ein vanleg kastevideo. Ein disk langt unna
-   som nesten står stille framfor tre, kan lina slutte på toppen av flukta: trykk då inn resten sjølv under
-   **Rett opp sjølv**. Flyttar kameraet seg, blir det målt og
+   forsvinn, og spelar så av resultatet. Det tek om lag 20–25 sekund for ein vanleg kastevideo. **Lag linja
+   automatisk** går alltid gjennom videoen frå starten om han er 20 sekund eller kortare, same kvar du har spola til;
+   er han lengre, går han 20 sekund frå biletet som er vist. Ein disk langt unna som nesten står stille framfor tre,
+   kan lina av og til slutte på toppen av flukta: trykk då inn resten sjølv under **Rett opp sjølv**. Flyttar kameraet seg, blir det målt og
    teke med av seg sjølv, så lina står fast i landskapet. Er disken borte bak eit tre ei lita stund, held lina fram
    etterpå. Appen finn kastaren og slippet sjølv, og berre det som flyg ut frå handa kan vere disken, så eit gjerde
    eller tre i bakgrunnen blir ikkje teke for han. Finn han slippet men ikkje disken, er starten merka: spol til der
