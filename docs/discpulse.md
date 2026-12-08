@@ -1025,6 +1025,13 @@ Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** last
    til slepp), så blir berre den biten spelt av om og om igjen. Stripa med småbilete viser biletet for kvar fase – trykk
    på eit for å hoppe dit. Med tastatur: mellomrom eller **K** spelar og stoppar, **J** saktare, **L** fortare,
    komma og punktum går eitt bilete tilbake eller fram.
+
+   **Teikne og banespor:** kryss av for **Markering**, vel **Linje**, **Pil**, **Sirkel** eller **Vinkel** og trykk
+   i biletet. Ei line eller ei pil tek to trykk og viser vinkelen mot vatnrett (↔) eller loddrett (↕), ein sirkel
+   tek midten og så kanten, og ein vinkel tek tre trykk med toppunktet i midten (til dømes skulder, albue,
+   handledd), så står vinkelen ved toppunktet. Markeringane står i alle bileta, og videoknappane er borte medan du
+   teiknar. Kryss av for **Banespor** for å sjå kvar handleddet på kastehanda, hovudet og midten av hofta har vore
+   fram til biletet som blir vist: ei rund eller rett handleddsbane, eit hovud som står eller glir.
 5. Under **Målingar** står reachback-djupn, albogevinkel, kneet på plantefoten, hofte–skulder-separasjon, balanse og
    tempo. Kvar måling viser **sikkerheit** i prosent. Målingar merkte **Estimert** byggjer på djupn som modellen
    gjettar frå biletet, så ta dei med ei klype salt. Kryss av for **Vinklar** for å sjå vinkelen i albogen på
@@ -1082,6 +1089,7 @@ kast-for-kast-statistikken), ved sida av teknikken. Trykk på datoen for å opne
 video, med same sakte film som over, og du kan slette analysen. Kryss av for **Markering** og
 trykk to punkt i biletet for å teikne ei referanseline, til dømes loddrett gjennom plantefoten: lina står i alle bileta,
 så du ser om hovudet eller hofta flyttar seg forbi ho, og vinkelen mot vatnrett (↔) eller loddrett (↕) står ved lina.
+Pil, sirkel, vinkel og **Banespor** finst her òg, som over.
 **Angre** tek bort den siste. Markeringane blir ikkje lagra, men kjem med på biletet du lastar ned. Kryss av for **3D** for å sjå
 skjelettet for same bilete frå ein annan kant: **Frå sida**, **Ovanfrå** eller som **Kameraet** såg det – dra i
 biletet, bruk **Drei** eller piltastane for å snu det. Djupna er modellen si gjetting frå eitt kamera, så sjå på det
