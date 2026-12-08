@@ -1180,18 +1180,23 @@ du kjenner frå proffvideoar. Videoen blir verande på telefonen, og videoen med
    etterpå. Appen finn kastaren og slippet sjølv, og berre det som flyg ut frå handa kan vere disken, så eit gjerde
    eller tre i bakgrunnen blir ikkje teke for han. Finn han slippet men ikkje disken, er starten merka (sjå punkt 3).
    Er kastet seinare i ein lang video, går du dit og trykkjer **Lag linja automatisk** på nytt.
-3. **Stoppar lina for tidleg** – eller fann appen berre slippet – spolar du til biletet der disken ligg still, etter
-   at han har landa eller rulla ferdig, trykkjer **🏁 Disken stoppa her** og trykkjer på disken. Appen følgjer då
-   disken i bileta mellom der lina slutta og trykket ditt, og lina går heilt dit, med rullinga på bakken. Lina blir
-   kutta der du trykte, om ho gjekk lenger. Rørte kameraet seg, blir berre punktet lagt inn; trykk gjerne på det
-   høgaste punktet òg under **Rett opp sjølv**.
-4. Bomma appen heilt, opnar du **Rett opp sjølv**. Der kan du gå til biletet like etter slippet og trykkje **Finn disken**,
-   eller slå på **Merk disken**, trykkje på disken og trykkje **Følg disken**. Appen spelar då av videoen sakte og
-   følgjer disken så langt han klarer. Mistar han disken, går du fram til der disken er att og gjer det same igjen.
-   Du kan òg trykkje inn disken sjølv i nokre bilete: lina går mjukt gjennom punkta. **Angre siste** tek bort det
-   siste trykket og det som vart følgt frå det. **Kameraet rører seg** er kryssa av når appen målte at kameraet
-   flytta seg; du kan slå det av og på sjølv. Målinga treng noko å halde seg til i biletet (tre, bakke, hus); berre
-   blå himmel kan ikkje målast.
+3. **Rett opp linja:** rett under videoen står tre knappar når appen er ferdig.
+   - **🏁 Disken stoppa her:** stoppar lina for tidleg – eller fann appen berre slippet – spolar du til biletet der
+     disken ligg still, etter at han har landa eller rulla ferdig, trykkjer knappen og så på disken (det står
+     «Trykk på disken» over videoen). Appen følgjer då disken mellom der lina slutta og trykket ditt, og lina går
+     heilt dit, med rullinga på bakken. Gjekk lina lenger, blir ho kutta der. Rørte kameraet seg, blir berre punktet
+     lagt inn; trykk gjerne inn det høgaste punktet òg under **Teikn linja sjølv**.
+   - **✂️ Kutt linja her:** går lina feil ein stad, til dømes ein krok på toppen, spolar du til det siste biletet der
+     ho er rett og trykkjer. Alt etter blir borte; trykk så **🏁 Disken stoppa her** der disken ligg still for å få
+     resten.
+   - **↶ Angre** tek attende den siste endringa, kva det enn var: eit kutt, eit trykk, det appen følgde eller lina
+     han teikna sjølv. Trykk fleire gonger for å gå lenger tilbake. **Tøm** fjernar heile lina.
+4. Bomma appen heilt, opnar du **Teikn linja sjølv** og følgjer stega der: gå til biletet like etter slippet og
+   trykk **Finn disken**, eller slå på **Merk disken**, trykk på disken og trykk **Følg disken**. Appen spelar då av
+   videoen sakte og følgjer disken så langt han klarer. Mistar han disken, går du fram til der disken er att og gjer
+   det same igjen. Du kan òg trykkje inn disken sjølv i nokre bilete: lina går mjukt gjennom punkta. **Kameraet
+   rører seg** er kryssa av når appen målte at kameraet flytta seg; du kan slå det av og på sjølv. Målinga treng noko
+   å halde seg til i biletet (tre, bakke, hus); berre blå himmel kan ikkje målast.
 5. Vel **farge** og **tjukkleik**, og om lina skal **teiknast medan disken flyg** eller visast heil, og spel av for å
    sjå resultatet.
 6. **Last ned video med lina** spelar videoen av éin gong og lagar ein ny video med lina. Ha sida open til han er
