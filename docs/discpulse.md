@@ -1036,6 +1036,10 @@ Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** last
    **3×** blir biletet forstørra og følgjer kastaren av seg sjølv, så du slepp å dra; videoknappane er borte medan
    du zoomar (bruk sakte-film-knappane under).
 
+   **Stroboskopbilete:** vel 4, 6 eller 8 augneblink og trykk **Lag bilete**, så får du deg sjølv frå reachback til
+   follow-through i eitt bilete, som du kan laste ned. Kameraet må stå still; rørte det seg, seier appen frå.
+   **Slør andletet** gjeld òg her.
+
    **Video i sakte film:** trykk **Last ned video** for å lage ein video av dei analyserte bileta – eller berre
    loopen, om han er på – i farten du har valt (høgst 1×), med skjelett, banespor og markeringar slik du ser dei.
    Videoen blir laga på telefonen og ikkje lasta opp. **Slør andletet** er på frå start: andletet blir gjort om til
