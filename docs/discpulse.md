@@ -1131,6 +1131,21 @@ fase**: når kast A er i reachback, er kast B òg i reachback, sjølv om det ein
 - Tabellen viser målingane for A og B og **skilnaden** (B − A). Skilnaden seier korleis kasta er ulike, ikkje kva
   som er best.
 
+### Video mot video
+
+Vil du sjå sjølve videoane ved sida av kvarandre, opnar du **Form Lab → Video mot video** (`/form/samanlikn/video`).
+Vel kastehand og kasttype, vel **video A** og **video B** og trykk **Analyser begge**. Begge videoane blir på
+telefonen eller datamaskina di; ingenting blir lasta opp eller lagra.
+
+- Kvar video blir analysert som i Form Lab. Finst det fleire kast i ein video, vel du kva for eitt under **Kast i A/B**.
+  Finst det ikkje noko kast, blir dei første sekunda brukte, og det står på sida.
+- Er eit klipp filma i sakte film i kameraappen, vel du **Klippet er senka** for den videoen.
+- **Side om side** viser begge videoane med skjelett. **Oppå kvarandre** legg video B oppå A, like stor og med hofta
+  på same stad. Med **Kast B synleg** vel du kor gjennomsiktig B skal vere.
+- Spel av i 1/8× til 1×, gå bilete for bilete eller trykk på ein fase. B følgjer fasane til A: mellom to fasar går B
+  fortare eller seinare, så kasta er i same fase samstundes.
+- Synkroniseringa er berre så god som fasane analysen finn. Film frå sida, som elles i Form Lab.
+
 ### Kor like er kasta?
 
 Kryss av **tre til seks** kast i **Mine analysar** og trykk **Samanlikn dei valde**. Då blir skjeletta **stabla**: alle
