@@ -40,8 +40,9 @@ kva du betalte for, fordi du valde det med eit trykk.
 
 !!! merk "Vipps spør om namnet ditt"
     I godkjenninga står det ei linje om at namnet blir delt med oss. Då kan vi
-    sjå kven som er med. Du treng ikkje seie ja — betalinga er like gyldig, og
-    potten bryr seg ikkje om kven pengane kom frå.
+    sjå kven som er med. **Du må seie ja for å betale** — Vipps lèt deg ikkje
+    fullføre utan. Du blir spurd éin gong; samtykket varer ei veke, så du slepp
+    skjermen neste gong du betaler same veka.
 
 ### Eller vipps til nummeret, som før
 
