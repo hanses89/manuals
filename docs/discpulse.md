@@ -1031,7 +1031,8 @@ Videoen blir analysert på telefonen eller datamaskina di og blir **ikkje** last
    tek midten og så kanten, og ein vinkel tek tre trykk med toppunktet i midten (til dømes skulder, albue,
    handledd), så står vinkelen ved toppunktet. Markeringane står i alle bileta, og videoknappane er borte medan du
    teiknar. Kryss av for **Banespor** for å sjå kvar handleddet på kastehanda, hovudet og midten av hofta har vore
-   fram til biletet som blir vist: ei rund eller rett handleddsbane, eit hovud som står eller glir. Med **🔍 2×** eller
+   fram til biletet som blir vist: ei rund eller rett handleddsbane, eit hovud som står eller glir. Bilete der
+   modellen mista deg eller fann kroppen ein annan stad (til dømes på bagen), blir hoppa over, så banen kan ha hol. Med **🔍 2×** eller
    **3×** blir biletet forstørra og følgjer kastaren av seg sjølv, så du slepp å dra; videoknappane er borte medan
    du zoomar (bruk sakte-film-knappane under).
 
@@ -1152,6 +1153,19 @@ telefonen eller datamaskina di; ingenting blir lasta opp eller lagra.
 - Spel av i 1/8× til 1×, gå bilete for bilete eller trykk på ein fase. B følgjer fasane til A: mellom to fasar går B
   fortare eller seinare, så kasta er i same fase samstundes.
 - Synkroniseringa er berre så god som fasane analysen finn. Film frå sida, som elles i Form Lab.
+
+### Forseinka vising
+
+Vil du sjå deg sjølv medan du trenar, opnar du **Form Lab → Forseinka vising** (`/form/forsinka`). Set telefonen på
+eit stativ eller lén han mot bagen 3–5 meter unna, vel kor lenge biletet skal vere forseinka (3–15 sekund) og trykk
+**Start kameraet**. Putt eller kast, snu deg, og sjå kva du nett gjorde – utan å trykkje på noko.
+
+- Første gong spør nettlesaren om lov til å bruke kameraet.
+- **Byt kamera** vel kameraet på framsida eller baksida; **Spegelvend** snur biletet som i ein spegel.
+- **Frys biletet** held biletet som blir vist; **Hald fram** går vidare. **Fullskjerm** gjer biletet større.
+- Skjermen blir halden på medan visinga går.
+- Biletet blir berre vist på skjermen din. Ingenting blir teke opp, lagra eller lasta opp, og kvart bilete blir
+  borte når det er vist.
 
 ### Kor like er kasta?
 
