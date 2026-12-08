@@ -426,6 +426,10 @@ Trykk **Profil** nedst. Øvst står namnet ditt, DiscPulse-ratinga og **trenden*
 av dei siste ti rundane med rating). **⚙** opnar innstillingane: konto, Metrix-profil,
 personvern, Garmin-klokker, språk og tema.
 
+Er du logga inn med kvamdgs-kontoen din, ser du **I bagen**: hovudbagen din frå BagBuilder (bag.kvamdgs.no) med
+puttarar, midrange, fairway og distance og flygetala til kvar disk. Bagen må vere offentleg i BagBuilder og laga med
+same e-postadresse som kvamdgs-kontoen. *(Innlogging med kvamdgs-konto kjem snart.)*
+
 Har nokon lagt deg til i ein runde, står han øvst under **Rundar du er lagd til i**: trykk
 **Godta** for å få runden på profilen din, eller **Avslå**.
 
