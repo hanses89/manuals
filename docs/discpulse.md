@@ -1175,22 +1175,26 @@ du kjenner frå proffvideoar. Videoen blir verande på telefonen, og videoen med
    forsvinn, og spelar så av resultatet. Det tek om lag 20–25 sekund for ein vanleg kastevideo. **Lag linja
    automatisk** går alltid gjennom videoen frå starten om han er 20 sekund eller kortare, same kvar du har spola til;
    er han lengre, går han 20 sekund frå biletet som er vist. Ein disk langt unna som nesten står stille framfor tre,
-   kan lina av og til slutte på toppen av flukta: trykk då inn resten sjølv under **Rett opp sjølv**. Flyttar kameraet seg, blir det målt og
+   kan lina av og til slutte på toppen av flukta – sjå punkt 3. Flyttar kameraet seg, blir det målt og
    teke med av seg sjølv, så lina står fast i landskapet. Er disken borte bak eit tre ei lita stund, held lina fram
    etterpå. Appen finn kastaren og slippet sjølv, og berre det som flyg ut frå handa kan vere disken, så eit gjerde
-   eller tre i bakgrunnen blir ikkje teke for han. Finn han slippet men ikkje disken, er starten merka: spol til der
-   disken landar og trykk der, og trykk gjerne på det høgaste punktet òg, så blir lina ein boge.
+   eller tre i bakgrunnen blir ikkje teke for han. Finn han slippet men ikkje disken, er starten merka (sjå punkt 3).
    Er kastet seinare i ein lang video, går du dit og trykkjer **Lag linja automatisk** på nytt.
-3. Bomma appen, opnar du **Rett opp sjølv**. Der kan du gå til biletet like etter slippet og trykkje **Finn disken**,
+3. **Stoppar lina for tidleg** – eller fann appen berre slippet – spolar du til biletet der disken ligg still, etter
+   at han har landa eller rulla ferdig, trykkjer **🏁 Disken stoppa her** og trykkjer på disken. Appen følgjer då
+   disken i bileta mellom der lina slutta og trykket ditt, og lina går heilt dit, med rullinga på bakken. Lina blir
+   kutta der du trykte, om ho gjekk lenger. Rørte kameraet seg, blir berre punktet lagt inn; trykk gjerne på det
+   høgaste punktet òg under **Rett opp sjølv**.
+4. Bomma appen heilt, opnar du **Rett opp sjølv**. Der kan du gå til biletet like etter slippet og trykkje **Finn disken**,
    eller slå på **Merk disken**, trykkje på disken og trykkje **Følg disken**. Appen spelar då av videoen sakte og
    følgjer disken så langt han klarer. Mistar han disken, går du fram til der disken er att og gjer det same igjen.
    Du kan òg trykkje inn disken sjølv i nokre bilete: lina går mjukt gjennom punkta. **Angre siste** tek bort det
    siste trykket og det som vart følgt frå det. **Kameraet rører seg** er kryssa av når appen målte at kameraet
    flytta seg; du kan slå det av og på sjølv. Målinga treng noko å halde seg til i biletet (tre, bakke, hus); berre
    blå himmel kan ikkje målast.
-4. Vel **farge** og **tjukkleik**, og om lina skal **teiknast medan disken flyg** eller visast heil, og spel av for å
+5. Vel **farge** og **tjukkleik**, og om lina skal **teiknast medan disken flyg** eller visast heil, og spel av for å
    sjå resultatet.
-5. **Last ned video med lina** spelar videoen av éin gong og lagar ein ny video med lina. Ha sida open til han er
+6. **Last ned video med lina** spelar videoen av éin gong og lagar ein ny video med lina. Ha sida open til han er
    ferdig. **Last ned bilete** gjev biletet som blir vist, med heile lina.
 
 ## Tastatur og skjermlesar
