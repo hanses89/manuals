@@ -171,7 +171,8 @@ om deg sjølv, lokasjon, heimebane, sosiale medium, land og kor langt du kastar
 backhand og forehand. I tillegg kan du:
 
 - **PDGA-oppslag** – søk opp namnet ditt og knyt PDGA-nummeret til profilen, så
-  blir ratinga vist.
+  blir ratinga vist. Skriv førenamn og etternamn (eller berre etternamnet, eller
+  PDGA-nummeret). Norske spelarar kjem først i lista.
 - **Metrix-rating** – blir vist ved sida av PDGA-ratinga under **Rating**. Ho
   blir henta frå bagtag-listene på Metrix, så ho finst berre når du står i
   minst éi bagtag-liste og bagtag-namnet ditt stemmer (sjå under). Bagtag-nummer
