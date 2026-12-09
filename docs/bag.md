@@ -63,6 +63,12 @@ til dømes ein turneringsbag og ein til skogsrunden. I baggen kan du òg krysse
 av for utstyr som retriever, paraply og vassflaske, slik at totalvekta blir
 rett.
 
+Har du ingen hovudbag frå før (til dømes når du lagar den første baggen), er
+**★ Hovudbag** slått på frå start. Når baggen er laga, spør appen om han skal
+vere offentleg, slik at han kan visast på profilen din her og på profilen din
+på kvamdgs.no. Vel **Ikkje no** om du vil halde han privat – du kan endre det
+seinare.
+
 Alle baggar får eit standardbilete som viser baggen med utstyret du har kryssa
 av. Vil du heller ha eit bilete av din eigen bag, trykkjer du på biletet på
 dashboardet og vel **Endre bag-bilete**. Då blir ditt bilete vist i staden,
@@ -192,7 +198,8 @@ følgjer deg.
 
 Kvar bag er anten **🔒 Privat** (berre du ser han) eller **🌐 Offentleg**. Du
 byter på bagsida (pillene under oversikta), i **Rediger bag**, eller med
-brytaren på bagkortet under **Profil**. Ein ny bag er privat til du endrar det.
+brytaren på bagkortet under **Profil**. Ein ny bag er privat til du endrar det
+(for ein ny hovudbag spør appen deg, sjå [Lag ein bag](#lag-ein-bag)).
 Ein offentleg bag kan sjåast av alle med lenkja, òg dei som ikkje har konto:
 
 - Bag: `bag.kvamdgs.no/bag/brukarnamnet-ditt`
@@ -209,7 +216,8 @@ eit bilete av baggen som du kan leggje ut i sosiale medium.
 
 **Hovudbag:** Merk éin bag som **★ Hovudbag** på bagsida, i **Rediger bag**
 eller på bagkortet under **Profil**. Hovudbaggen blir vist som «In the bag» på
-profilen din. Du kan berre ha éin hovudbag; vel du ein ny, blir den gamle
+profilen din. Er han òg offentleg, blir han vist på «Min profil» på kvamdgs.no
+(same e-post som i BagBuilder). Du kan berre ha éin hovudbag; vel du ein ny, blir den gamle
 vanleg bag att.
 
 ## Feed og følgje
@@ -245,8 +253,12 @@ Preferansar**, der du òg slår dei av att.
 ## Innstillingar
 
 Bak namnet ditt nede i menyen ligg **Innstillingar**. Under **Preferansar**
-vel du om andre kan bla i diskane dine, og om grafane skal snuast for
-venstrehendt kasting. Under **Konto** ser du e-posten din. Same stad loggar du
+vel du **Tema**: **Lys**, **Mørk** eller **Automatisk**, som følgjer
+innstillinga på telefonen eller PC-en. Temaet blir teke i bruk med ein gong og
+gjeld berre eininga du er på, så du kan ha lyst på telefonen og mørkt på PC-en.
+Grafane i baggen og flight paths er mørke i begge tema. Same stad vel du om
+andre kan bla i diskane dine, og om grafane skal snuast for venstrehendt
+kasting. Under **Konto** ser du e-posten din. Same stad loggar du
 ut. Alt som blir vist på profilen, endrar du under **Profil → Rediger**.
 
 Kvar side har si eiga adresse, til dømes `bag.kvamdgs.no/disker`,
