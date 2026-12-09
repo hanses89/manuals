@@ -38,11 +38,16 @@ Du trykkjer, Vipps opnar seg med beløpet ferdig utfylt, du godkjenner, og du
 kjem tilbake til ei kvittering hos oss. **Du skriv inga melding.** Appen veit
 kva du betalte for, fordi du valde det med eit trykk.
 
-!!! merk "Vipps spør om namnet ditt"
-    I godkjenninga står det ei linje om at namnet blir delt med oss. Då kan vi
-    sjå kven som er med. **Du må seie ja for å betale** — Vipps lèt deg ikkje
-    fullføre utan. Du blir spurd éin gong; samtykket varer ei veke, så du slepp
-    skjermen neste gong du betaler same veka.
+!!! merk "Vipps spør om namnet og e-posten din"
+    I godkjenninga står det ei linje om at namn og e-postadresse blir delte med
+    oss. Namnet er for at vi skal sjå kven som er med; adressa er for at
+    butikken skal kunne sende gåvekortet om du vinn. **Du må seie ja for å
+    betale** — Vipps lèt deg ikkje fullføre utan. Du blir spurd éin gong;
+    samtykket varer ei veke, så du slepp skjermen neste gong du betaler same
+    veka.
+
+    Adressa blir ikkje brukt til noko anna. Ingen nyheitsbrev, og ho går ikkje
+    vidare til andre enn butikken.
 
 ### Eller vipps til nummeret, som før
 
@@ -195,13 +200,18 @@ synleg i historikken.
 
 ## Korleis får eg premien?
 
-CTP-premien kjem som eit **gåvekort i nettbutikken** på
+Premien — CTP, ace pot eller ein puttepott — kjem som eit **gåvekort i
+nettbutikken** på
 [kvamdgs.no](https://kvamdgs.no). Klubben kjøper kortet, og butikken sender det
 til deg på e-post.
 
-Difor blir du spurd om e-postadressa di når du vinn. Har du handla i butikken
-før, finn vi henne oftast sjølve — men ikkje alle har det, og då er det greitt
-om du seier henne.
+Adressa har vi oftast alt. Betalte du med knappen på nettstaden, kom ho frå
+Vipps saman med namnet ditt. Har du handla i butikken før, står ho der. Begge
+stader blir sjekka når vinnaren blir ført inn, så vanlegvis treng du ikkje
+gjere noko.
+
+Står ho ingen stad — du betalte til Vippsnummeret og har aldri handla i
+butikken — blir du spurd. Då er det berre å seie henne.
 
 Kortet kjem ikkje i same sekundet. Det ligg eit menneske og ei betaling
 imellom, så rekn med nokre dagar. Har det gått lang tid, sei frå til ein i
