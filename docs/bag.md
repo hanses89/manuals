@@ -187,11 +187,17 @@ backhand og forehand. I tillegg kan du:
 - **Bagtag** – slå opp bagtag-lista til klubben, vel namnet ditt i lista, og få
   taggen og bagtag-historikken din på profilen. Historikken krev at den som ser
   på, er innlogga.
-- **Sosiale medium** – lenkjene blir viste som ikon på den offentlege profilen.
-  Har du ikkje lagt inn nokon, finn du **+ Legg til sosiale medium** på profilen.
+- **Sosiale medium** – lenkjene blir viste som logoane til Instagram, Facebook,
+  X og YouTube på den offentlege profilen. Har du ikkje lagt inn nokon, finn du
+  **+ Legg til sosiale medium** på profilen.
+- **Samlinga** – andre innlogga spelarar ser diskane dine på profilen: ein graf
+  over alle diskane, disk-fordeling og sist lagt til. Vil du halde samlinga for
+  deg sjølv, slår du av **Samlinga** under **Deling og personvern**. Baggane
+  styrer du framleis kvar for seg med brytaren på bagkortet.
 
-Profilen viser først statistikk, rating (PDGA og Metrix) og baggane dine, så disk-fordeling, sist
-lagt til og bagtag. Nedst ligg **Sosialt og aktivitet**: trykk på overskrifta
+Profilen viser først statistikk, rating (PDGA og Metrix) og baggane dine, så ein
+graf over alle diskane, disk-fordeling, sist lagt til og bagtag. Har du valt
+baggar med ✓, viser grafen berre diskane i dei. Nedst ligg **Sosialt og aktivitet**: trykk på overskrifta
 for å opne aktiviteten din, finne spelarar og sjå kven du følgjer og kven som
 følgjer deg.
 
@@ -225,7 +231,8 @@ vanleg bag att.
 
 I **Feed** ser du oppdateringar frå spelarane du følgjer: nye diskar, nye
 baggar og innlegg dei skriv. Du kan like og kommentere, og på profilen til ein
-annan spelar trykkjer du **Følg**. Bjølla oppe til høgre viser varsel om nye
+annan spelar trykkjer du **Følg**. Profilen og dei offentlege baggane til andre
+opnar inne i appen, så menyen er der heile tida. Pila øvst tek deg tilbake. Bjølla oppe til høgre viser varsel om nye
 kommentarar, likes og følgjarar. Likar nokon det same fleire gonger, får du
 berre eitt varsel.
 
