@@ -193,7 +193,7 @@ backhand og forehand. I tillegg kan du:
 - **Følgjartal** – under **Rediger → Følgjartal** koplar du til Instagram eller
   TikTok (du loggar inn hos dei og kjem tilbake hit), eller skriv inn
   YouTube-kanalen din. Talet blir vist ved logoen på profilen og oppdatert kvar
-  natt. Instagram gjev berre tal for profesjonelle kontoar (bedrift eller
+  natt. Har du ikkje lagt inn lenkje sjølv, lenkjer logoen til kontoen du kopla til. Instagram gjev berre tal for profesjonelle kontoar (bedrift eller
   skapar). Facebook og X viser berre lenkje, utan tal. **Kople frå** slettar
   koplinga.
 - **Samlinga** – andre innlogga spelarar ser diskane dine på profilen: ein graf
