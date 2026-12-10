@@ -187,9 +187,15 @@ backhand og forehand. I tillegg kan du:
 - **Bagtag** – slå opp bagtag-lista til klubben, vel namnet ditt i lista, og få
   taggen og bagtag-historikken din på profilen. Historikken krev at den som ser
   på, er innlogga.
-- **Sosiale medium** – lenkjene blir viste som logoane til Instagram, Facebook,
-  X og YouTube på den offentlege profilen. Har du ikkje lagt inn nokon, finn du
+- **Sosiale medium** – lenkjene blir viste som logoane til Instagram, TikTok,
+  Facebook, X og YouTube på den offentlege profilen. Har du ikkje lagt inn nokon, finn du
   **+ Legg til sosiale medium** på profilen.
+- **Følgjartal** – under **Rediger → Følgjartal** koplar du til Instagram eller
+  TikTok (du loggar inn hos dei og kjem tilbake hit), eller skriv inn
+  YouTube-kanalen din. Talet blir vist ved logoen på profilen og oppdatert kvar
+  natt. Instagram gjev berre tal for profesjonelle kontoar (bedrift eller
+  skapar). Facebook og X viser berre lenkje, utan tal. **Kople frå** slettar
+  koplinga.
 - **Samlinga** – andre innlogga spelarar ser diskane dine på profilen: ein graf
   over alle diskane, disk-fordeling og sist lagt til. Vil du halde samlinga for
   deg sjølv, slår du av **Samlinga** under **Deling og personvern**. Baggane
