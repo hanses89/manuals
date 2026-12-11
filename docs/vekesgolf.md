@@ -206,12 +206,15 @@ nettbutikken** på
 til deg på e-post.
 
 Adressa har vi oftast alt. Betalte du med knappen på nettstaden, kom ho frå
-Vipps saman med namnet ditt. Har du handla i butikken før, står ho der. Begge
+Vipps saman med namnet ditt. Har du vunne før, står ho på den premien. Begge
 stader blir sjekka når vinnaren blir ført inn, så vanlegvis treng du ikkje
 gjere noko.
 
-Står ho ingen stad — du betalte til Vippsnummeret og har aldri handla i
-butikken — blir du spurd. Då er det berre å seie henne.
+Står ho ingen stad — du betalte til Vippsnummeret og har ikkje vunne før —
+blir du spurd. Då er det berre å seie henne.
+
+Vi slår **ikkje** opp i butikken. Klubben og butikken er to ulike einingar, og
+kundelista til butikken er ikkje klubben sin.
 
 Kortet kjem ikkje i same sekundet. Det ligg eit menneske og ei betaling
 imellom, så rekn med nokre dagar. Har det gått lang tid, sei frå til ein i
