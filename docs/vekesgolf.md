@@ -103,37 +103,19 @@ tysdag kl. 20 i Norheimsund Idrettshall**, gjennom heile vinteren.
 Framsida byter då om: puttekvelden står øvst, og ukesgolfen flyttar seg ned
 til han er i gang att om våren.
 
-### To pottar, som om sommaren
-
-| | Kva det er |
-|---|---|
-| **Dagspott** | 25 kr per deltakar. Den som vinn kvelden, får heile potten den kvelden |
-| **Sesongpott** | 25 kr per deltakar. Veks gjennom heile vinteren. **Den beste halvparten av rundane tel**, så du kan stå over nokre kveldar og framleis vere med |
-
-Det er same mønsteret som CTP og ace pot. Skilnaden er at sesongpotten har ein
-**kjend sluttdato** — han blir betalt ut når ligaen er over, ikkje når nokon
-treffer noko.
-
-!!! merk "Avlyst midtvegs? Potten går til den som leiar"
-    Blir sesongen avbroten, blir ikkje pengane refunderte. Dei rundane som er
-    spelte talde, og den som leiar får potten.
-
-### Slik blir du med
-
-Trykk på knappen på framsida — **Dagspott**, **Sesongpott** eller **Begge** —
-på same måte som for ukesgolfen. Du skriv inga melding.
-
-Du kan betale heilt til kveldsvinnaren er registrert. Det er med vilje mildare
-enn ukesgolfen, som stenger når runden startar: i hallen møter folk opp og
-betaler på staden, og det skal gå an å bli med sjølv om du kom fem minutt for
-seint.
-
 !!! merk "Påmelding og stilling er i DGPUTT"
-    Appen held styr på **pengane**. Sjølve puttinga og stillinga ligg i
-    DGPUTT-appen — last han ned, registrer deg, og søk opp **KFGPL**.
+    Puttinga og stillinga ligg i DGPUTT-appen — last han ned, registrer deg,
+    og søk opp **KFGPL**.
 
     Difor står det ingen resultatliste her. Ei liste som blir kopiert er ei
     liste som blir gammal.
+
+!!! merk "Det er ingen pott på puttekvelden"
+    Ei stund hadde ligaen ein dagspott og ein sesongpott, som motstykke til
+    CTP og ace pot. Styret vedtok 14. desember 2026 at puttetreninga ikkje
+    skal ha pottar, og det er ingenting å betale for å vere med.
+
+    Du møter berre opp.
 
 ## Sidene
 
