@@ -44,6 +44,7 @@ nav:
   - Banedesign: banedesign.md
   - Vekesgolf: vekesgolf.md
   - DiscPulse: discpulse.md
+  - JARVIS: jarvis.md
 
 markdown_extensions:
   - admonition
