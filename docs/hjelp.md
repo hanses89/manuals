@@ -45,7 +45,7 @@ Ei bag som fungerer har litt av kvart: noko understabilt du kan kaste rett,
 noko overstabilt til vind, og puttarar du kjenner godt.
 
 !!! note "Vil du sjå banen teikna?"
-    [Flightbane](flight.md) viser kastebanen til kvar einskild disc, og er ein
+    [Flightbane](../flight/brukarmanual.md) viser kastebanen til kvar einskild disc, og er ein
     god neste stad å gå når du har fått framlegga her.
 
 ## Om ein disc manglar
