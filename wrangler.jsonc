@@ -1,0 +1,23 @@
+{
+  // Cloudflare hostar sida sjølv, så det finst ingen origin - og dermed ikkje
+  // noko origin-sertifikat som kan gå ut. Det var det som tok ned
+  // manuals.hanses.no 15.12.2026: GitHub Pages fekk ikkje fornya
+  // Let's Encrypt-sertifikatet fordi DNS-posten var proxya, og ACME-valideringa
+  // nådde aldri GitHub.
+  "name": "manuals",
+  "compatibility_date": "2026-12-17",
+
+  // Bygd av `mkdocs build` i same workflow. Må stemme med site_dir i mkdocs.yml.
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  },
+
+  // Steg 1: deploy utan domene, så vi kan verifisere på workers.dev først.
+  "workers_dev": true
+
+  // Steg 2, når det er verifisert og DNS-posten er sletta:
+  // "routes": [
+  //   { "pattern": "manuals.hanses.no", "custom_domain": true }
+  // ]
+}

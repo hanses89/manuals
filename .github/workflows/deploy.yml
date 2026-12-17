@@ -5,18 +5,23 @@ on:
     branches: [main]
   workflow_dispatch:
 
-permissions:
-  contents: write
-
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
       - run: pip install -r requirements-docs.txt
-      - run: mkdocs gh-deploy --force
+      - run: mkdocs build
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Deploy til Cloudflare Workers
+        run: npx --yes wrangler@latest deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
