@@ -20,8 +20,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+
+      # Verdiane blir trimma: eit linjeskift på slutten av ein secret gir
+      # "Invalid account ID" frå wrangler, og det er lett å få med seg ved
+      # innliming. Trimminga gjer at feilen ikkje kan gjenta seg.
       - name: Deploy til Cloudflare Workers
-        run: npx --yes wrangler@latest deploy
+        run: |
+          export CLOUDFLARE_ACCOUNT_ID="$(printf '%s' "$RAW_ACCOUNT_ID" | tr -d '[:space:]')"
+          export CLOUDFLARE_API_TOKEN="$(printf '%s' "$RAW_API_TOKEN" | tr -d '[:space:]')"
+          npx --yes wrangler@latest deploy
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RAW_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RAW_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
