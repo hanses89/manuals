@@ -13,11 +13,10 @@
     "not_found_handling": "404-page"
   },
 
-  // Steg 1: deploy utan domene, så vi kan verifisere på workers.dev først.
-  "workers_dev": true
-
-  // Steg 2, når det er verifisert og DNS-posten er sletta:
-  // "routes": [
-  //   { "pattern": "manuals.hanses.no", "custom_domain": true }
-  // ]
+  // custom_domain gjer at Cloudflare opprettar DNS-posten og sertifikatet sjølv.
+  // Krev at vertsnamnet IKKJE har ein CNAME-post frå før - difor måtte den gamle
+  // CNAME-en til hanses89.github.io slettast først.
+  "routes": [
+    { "pattern": "manuals.hanses.no", "custom_domain": true }
+  ]
 }
