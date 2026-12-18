@@ -99,6 +99,12 @@ overalt: i **Mine diskar**, på dashboardet og inne i baggen. Katalogen sjølv
 held på standardbiletet. Legg du til ein disk frå **Kjøpt i butikken**, får han
 biletet av akkurat den disken du kjøpte.
 
+Bilete du tek sjølv, blir minka automatisk før dei blir lasta opp. Under
+biletet finn du **✂ Fjern bakgrunn**: då blir disken klipt fri og lagd på
+kvit bakgrunn, slik som bileta i nettbutikken. Det tek nokre sekund. Liker du
+ikkje resultatet, trykkjer du **↶ Angre** før du lagrar. Ingenting blir lagra
+før du trykkjer **Lagre**. Du kan fjerne bakgrunnen på 20 bilete i timen.
+
 !!! info "Å eige ein disk og å ha han i baggen er to ulike ting"
     Ein disk du eig treng ikkje liggje i ein bag, og den same disken kan liggje
     i fleire baggar. Difor kan talet i **Mine diskar** vere høgare enn talet i
