@@ -117,6 +117,10 @@ til han er i gang att om våren.
 
     Du møter berre opp.
 
+!!! merk "Juleferie 2026"
+    Det er ingen puttekveldar 22. og 29. desember. Første kveld etter nyttår er
+    **tysdag 5. januar 2027**, og innlegget om han går ut fredag 1. januar.
+
 ## Sidene
 
 - **Framsida** – neste runde, kva som ligg i ace potten, og korleis du blir med.
