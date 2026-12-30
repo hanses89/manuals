@@ -156,6 +156,14 @@ nytt:
 5. Trykk **Importer**. Alt vert lagra på ein gong – går noko gale, vert ingenting
    lagra, og du kan prøve igjen.
 
+**Bilete:** CSV-fila frå Disc RPM har ikkje bileta. Når importen er ferdig, kan
+du hente dei: opne ein av bagane dine i Disc RPM, trykk **Del**, og lim inn
+lenkja under **📷 Hent bileta frå Disc RPM**. Alle diskane dine er med i lenkja,
+same kva bag du deler. Har du alt importert, finn du same steget nedst i
+importvindauget. Diskar som alt har bilete, vert ikkje endra, så du kan trygt
+køyre det på nytt om noko vart avbrote. Bileta kjem som dei er teke – vil du ha
+kvit bakgrunn, opnar du disken og trykkjer **Fjern bakgrunn**.
+
 Eigne flygetal frå Disc RPM vert tekne med når dei er ulike katalogen. Fargen
 vert teken med når du har valt ein. Importerer du ein ny eksport seinare, kjem
 berre diskane som er nye. Importen skriv ikkje kvar disk inn i «Min aktivitet».
