@@ -183,6 +183,13 @@ høgre for å sjå diskane som kort i staden: bilete, flygetal og plastikk og
 vekt. Under **Val** over korta legg du til nye diskar, hentar diskar frå
 samlinga, ser kva baggen manglar, eller vel alle.
 
+Over disklista i baggen kan du **søkje** (namn, merke, plast), filtrere på
+**Distance**, **Fairway**, **Mid** og **Putter**, og **sortere** etter namn,
+merke, kategori, speed eller stabilitet. Standard er speed, høgast først, og
+valet ditt blir hugsa for alle baggane (Mine diskar har si eiga sortering).
+Diskar som ikkje passar filteret, blir dimma i grafen. **Vel alle** vel berre
+diskane som er synlege, og endrar du søket, blir markeringa nullstilt.
+
 ## Flight paths
 
 Vel ut diskar frå ein bag og sjå flygekurvene teikna oppå kvarandre, sett
