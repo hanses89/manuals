@@ -135,6 +135,32 @@ Heile samlinga di, med søk på namn, merke og plastikk, og filter på bag og
 status. Her fjernar du diskar du har mista eller selt – set status til **Tapt**
 i staden for å slette, så held historikken seg.
 
+### Importer frå Disc RPM
+
+Har du samlinga di i Disc RPM, kan du hente ho inn utan å leggje inn diskane på
+nytt:
+
+1. Eksporter diskane dine som CSV i Disc RPM (fila heiter `discs.csv`).
+2. Gå til **Mine diskar** og trykk **⇪ Importer**. Vel fila.
+3. Du ser alle diskane før noko vert lagra. For kvar bag i Disc RPM vel du om
+   han skal bli ein **ny bag**, gå inn i ein bag du **alt har**, **merkast som
+   tapt** eller ikkje leggjast i nokon bag. Ein bag som heiter noko med «lost»
+   eller «tapt», er føreslått som tapt.
+4. **Vis berre dei som treng sjekk** viser diskane du bør sjå på:
+   - **Usikker modell**: modellen finst berre hos eit anna merke. Han er ikkje
+     hukka av – sjekk og hak av, eller søk opp rett modell.
+   - **Utan treff**: søk opp modellen i feltet under, eller la vere.
+   - **Ukjend plast**: plasten vert lagra som tekst slik han står i fila.
+   - **Finst kanskje alt**: du har alt ein disk med same modell, plast og vekt.
+     Han er ikkje hukka av, så du får ikkje dobbelt opp.
+5. Trykk **Importer**. Alt vert lagra på ein gong – går noko gale, vert ingenting
+   lagra, og du kan prøve igjen.
+
+Eigne flygetal frå Disc RPM vert tekne med når dei er ulike katalogen. Fargen
+vert teken med når du har valt ein. Importerer du ein ny eksport seinare, kjem
+berre diskane som er nye. Importen skriv ikkje kvar disk inn i «Min aktivitet».
+Maks 1000 diskar per fil.
+
 ## Speed vs. stabilitet
 
 Inne i ein bag finn du grafen som plottar diskane etter fart og stabilitet.
