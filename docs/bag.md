@@ -187,7 +187,7 @@ Over disklista i baggen kan du **søkje** (namn, merke, plast), filtrere på
 **Distance**, **Fairway**, **Mid** og **Putter**, og **sortere** etter namn,
 merke, kategori, speed eller stabilitet. Standard er speed, høgast først, og
 valet ditt blir hugsa for alle baggane (Mine diskar har si eiga sortering).
-Diskar som ikkje passar filteret, blir dimma i grafen. **Vel alle** vel berre
+Diskar som ikkje passar filteret, blir dimma og lagde bak dei andre i grafen. **Vel alle** vel berre
 diskane som er synlege, og endrar du søket, blir markeringa nullstilt.
 
 ## Flight paths
